@@ -3522,7 +3522,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-a2a-apicurio-registry/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-agentic::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-agentic::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-agentic",
     "classifier": "jar",
     "earliestVersion": "1.2.0.CR1",
@@ -3531,11 +3531,11 @@
     "since": 1756814829000,
     "sinceMonth": 1756706400000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795250421000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-agentic/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-agentic/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-ai-gemini::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-ai-gemini::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-ai-gemini",
     "classifier": "jar",
     "earliestVersion": "0.25.0.CR2",
@@ -3544,9 +3544,9 @@
     "since": 1740393912000,
     "sinceMonth": 1738389600000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795250421000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-ai-gemini/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-ai-gemini/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-anthropic::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-anthropic",
@@ -3561,7 +3561,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-anthropic/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-azure-openai::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-azure-openai::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-azure-openai",
     "classifier": "jar",
     "earliestVersion": "0.2.0",
@@ -3570,11 +3570,11 @@
     "since": 1701155208000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250421000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-azure-openai/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-azure-openai/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-bedrock::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-bedrock::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-bedrock",
     "classifier": "jar",
     "earliestVersion": "0.26.2",
@@ -3583,9 +3583,9 @@
     "since": 1744035916000,
     "sinceMonth": 1743487200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795250421000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-bedrock/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-bedrock/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-chat-scopes-websocket::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-chat-scopes-websocket",
@@ -3613,7 +3613,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-chat-scopes/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-chatbot::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-chatbot::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-chatbot",
     "classifier": "jar",
     "earliestVersion": "0.22.0.CR1",
@@ -3622,11 +3622,11 @@
     "since": 1732544492000,
     "sinceMonth": 1730440800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250422000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-chatbot/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-chatbot/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-chroma::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-chroma::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-chroma",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -3635,9 +3635,9 @@
     "since": 1699969332000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250422000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-chroma/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849529000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-chroma/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-cohere::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-cohere",
@@ -3665,7 +3665,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-context-compaction/2.0.0.CR1/jar",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-core::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-core::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-core",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -3674,11 +3674,11 @@
     "since": 1699969327000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250422000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-core/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849530000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-core/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-easy-rag::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-easy-rag::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-easy-rag",
     "classifier": "jar",
     "earliestVersion": "0.10.0",
@@ -3687,9 +3687,9 @@
     "since": 1711459890000,
     "sinceMonth": 1709272800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250422000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-easy-rag/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849530000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-easy-rag/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-gemini-common::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-gemini-common",
@@ -3743,7 +3743,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-hibernate/1.15.1/jar",
     "version": "1.15.1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-hugging-face::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-hugging-face::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-hugging-face",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -3752,11 +3752,11 @@
     "since": 1699969324000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250422000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-hugging-face/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849530000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-hugging-face/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-infinispan::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-infinispan::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-infinispan",
     "classifier": "jar",
     "earliestVersion": "0.8.1",
@@ -3765,9 +3765,9 @@
     "since": 1707990890000,
     "sinceMonth": 1706767200000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250422000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-infinispan/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849530000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-infinispan/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-jinfer::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-jinfer",
@@ -3834,7 +3834,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-mcp-apicurio-registry/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-mcp::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-mcp::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-mcp",
     "classifier": "jar",
     "earliestVersion": "0.23.0.CR2",
@@ -3843,9 +3843,9 @@
     "since": 1734968553000,
     "sinceMonth": 1733032800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250423000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-mcp/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-mcp/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-memory-store-mongodb::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-memory-store-mongodb",
@@ -3873,7 +3873,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-memory-store-redis/2.0.0.CR1/jar",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-milvus::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-milvus::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-milvus",
     "classifier": "jar",
     "earliestVersion": "0.5.0",
@@ -3882,11 +3882,11 @@
     "since": 1703078147000,
     "sinceMonth": 1701410400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-milvus/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-milvus/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-mistral-ai::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-mistral-ai::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-mistral-ai",
     "classifier": "jar",
     "earliestVersion": "0.10.0",
@@ -3895,9 +3895,9 @@
     "since": 1711459887000,
     "sinceMonth": 1709272800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250423000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-mistral-ai/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-mistral-ai/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-mock-api::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-mock-api",
@@ -3964,7 +3964,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-oidc-model-auth-provider/2.0.0.CR1/jar",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-ollama::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-ollama::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-ollama",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -3973,9 +3973,9 @@
     "since": 1699969334000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-ollama/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-ollama/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-openai-common::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-openai-common",
@@ -3990,7 +3990,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-openai-common/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-openai::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-openai::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-openai",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -3999,9 +3999,9 @@
     "since": 1699969331000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-openai/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-openai/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-openshift-ai::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-openshift-ai",
@@ -4042,7 +4042,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-parsers-base/2.0.0.CR1/jar",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-pgvector::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-pgvector::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-pgvector",
     "classifier": "jar",
     "earliestVersion": "0.3.0",
@@ -4051,11 +4051,11 @@
     "since": 1701953662000,
     "sinceMonth": 1701410400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-pgvector/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-pgvector/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-pinecone::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-pinecone::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-pinecone",
     "classifier": "jar",
     "earliestVersion": "0.3.0",
@@ -4064,9 +4064,9 @@
     "since": 1701953654000,
     "sinceMonth": 1701410400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-pinecone/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-pinecone/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-qdrant::jar:1.15.1": {
     "artifactId": "quarkus-langchain4j-qdrant",
@@ -4081,7 +4081,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-qdrant/1.15.1/jar",
     "version": "1.15.1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-redis::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-redis::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-redis",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -4090,9 +4090,9 @@
     "since": 1699969336000,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795250423000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-redis/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849531000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-redis/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-skills::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-skills",
@@ -4133,7 +4133,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-typesafe/2.0.0.CR1/jar",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-vertex-ai-gemini::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-vertex-ai-gemini::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-vertex-ai-gemini",
     "classifier": "jar",
     "earliestVersion": "0.13.0",
@@ -4142,11 +4142,11 @@
     "since": 1715014435000,
     "sinceMonth": 1714543200000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250424000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-vertex-ai-gemini/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849532000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-vertex-ai-gemini/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-vertex-ai::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-vertex-ai::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-vertex-ai",
     "classifier": "jar",
     "earliestVersion": "0.13.0",
@@ -4155,11 +4155,11 @@
     "since": 1715014367000,
     "sinceMonth": 1714543200000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250424000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-vertex-ai/2.0.0.CR1/jar",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849532000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-vertex-ai/2.0.0/jar",
+    "version": "2.0.0"
   },
-  "io.quarkiverse.langchain4j:quarkus-langchain4j-watsonx::jar:2.0.0.CR1": {
+  "io.quarkiverse.langchain4j:quarkus-langchain4j-watsonx::jar:2.0.0": {
     "artifactId": "quarkus-langchain4j-watsonx",
     "classifier": "jar",
     "earliestVersion": "0.7.1",
@@ -4168,9 +4168,9 @@
     "since": 1706122594000,
     "sinceMonth": 1704088800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795250424000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-watsonx/2.0.0.CR1/",
-    "version": "2.0.0.CR1"
+    "timestamp": 1795849532000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langchain4j/quarkus-langchain4j-watsonx/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.langchain4j:quarkus-langchain4j-weaviate::jar:2.0.0.CR1": {
     "artifactId": "quarkus-langchain4j-weaviate",
@@ -5256,7 +5256,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.oidc-proxy/quarkus-oidc-proxy/0.7.0/jar",
     "version": "0.7.0"
   },
-  "io.quarkiverse.omnifaces:quarkus-omnifaces::jar:5.5.7": {
+  "io.quarkiverse.omnifaces:quarkus-omnifaces::jar:5.5.8": {
     "artifactId": "quarkus-omnifaces",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -5265,9 +5265,9 @@
     "since": 1661688215000,
     "sinceMonth": 1659333600000,
     "sinceYear": 1641016800000,
-    "timestamp": 1794501359000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/omnifaces/quarkus-omnifaces/5.5.7/",
-    "version": "5.5.7"
+    "timestamp": 1795803327000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.omnifaces/quarkus-omnifaces/5.5.8/jar",
+    "version": "5.5.8"
   },
   "io.quarkiverse.openapi.generator:quarkus-openapi-generator-moqu-wiremock::jar:2.25.0": {
     "artifactId": "quarkus-openapi-generator-moqu-wiremock",
@@ -6425,7 +6425,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.tektonclient/quarkus-tekton-client/1.3.0/jar",
     "version": "1.3.0"
   },
-  "io.quarkiverse.temporal:quarkus-temporal::jar:4.0.0": {
+  "io.quarkiverse.temporal:quarkus-temporal::jar:4.0.1": {
     "artifactId": "quarkus-temporal",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -6434,9 +6434,9 @@
     "since": 1723221680000,
     "sinceMonth": 1722492000000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795187115000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.temporal/quarkus-temporal/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1795881960000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.temporal/quarkus-temporal/4.0.1/jar",
+    "version": "4.0.1"
   },
   "io.quarkiverse.tika:quarkus-tika::jar:4.0.0": {
     "artifactId": "quarkus-tika",
@@ -16948,7 +16948,7 @@
     "url": "https://central.sonatype.com/artifact/org.camunda.bpm.quarkus/camunda-bpm-quarkus-engine/7.24.0/jar",
     "version": "7.24.0"
   },
-  "org.citrusframework:citrus-quarkus::jar:5.2.0": {
+  "org.citrusframework:citrus-quarkus::jar:5.2.1": {
     "artifactId": "citrus-quarkus",
     "classifier": "jar",
     "earliestVersion": "4.0.0",
@@ -16957,9 +16957,9 @@
     "since": 1698245813000,
     "sinceMonth": 1696140000000,
     "sinceYear": 1672552800000,
-    "timestamp": 1794607514000,
-    "url": "https://central.sonatype.com/artifact/org.citrusframework/citrus-quarkus/5.2.0/jar",
-    "version": "5.2.0"
+    "timestamp": 1795828586000,
+    "url": "https://central.sonatype.com/artifact/org.citrusframework/citrus-quarkus/5.2.1/jar",
+    "version": "5.2.1"
   },
   "org.drools:drools-quarkus::jar:10.2.0": {
     "artifactId": "drools-quarkus",
