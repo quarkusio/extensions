@@ -1416,7 +1416,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.asyncapi/quarkus-asyncapi/1.0.6/jar",
     "version": "1.0.6"
   },
-  "io.quarkiverse.authzed:quarkus-authzed-client::jar:0.25.0": {
+  "io.quarkiverse.authzed:quarkus-authzed-client::jar:0.26.0": {
     "artifactId": "quarkus-authzed-client",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -1425,9 +1425,9 @@
     "since": 1663847088000,
     "sinceMonth": 1662012000000,
     "sinceYear": 1641016800000,
-    "timestamp": 1793943010000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.authzed/quarkus-authzed-client/0.25.0/jar",
-    "version": "0.25.0"
+    "timestamp": 1796063228000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.authzed/quarkus-authzed-client/0.26.0/jar",
+    "version": "0.26.0"
   },
   "io.quarkiverse.azureservices:quarkus-azure-app-configuration::jar:1.2.5": {
     "artifactId": "quarkus-azure-app-configuration",
@@ -4211,7 +4211,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/langchain4j/quarkus-langchain4j-workload-model-auth-provider/2.0.0.CR1/",
     "version": "2.0.0.CR1"
   },
-  "io.quarkiverse.langfuse:quarkus-langfuse::jar:0.9.1": {
+  "io.quarkiverse.langfuse:quarkus-langfuse::jar:0.9.3": {
     "artifactId": "quarkus-langfuse",
     "classifier": "jar",
     "earliestVersion": "0.1.1",
@@ -4220,9 +4220,9 @@
     "since": 1780434759000,
     "sinceMonth": 1780293600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1793201925000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langfuse/quarkus-langfuse/0.9.1/jar",
-    "version": "0.9.1"
+    "timestamp": 1796147239000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.langfuse/quarkus-langfuse/0.9.3/jar",
+    "version": "0.9.3"
   },
   "io.quarkiverse.logging.cloudwatch:quarkus-logging-cloudwatch::jar:6.16.0": {
     "artifactId": "quarkus-logging-cloudwatch",
@@ -5490,7 +5490,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.opentracing.datadog/quarkus-datadog-opentracing/1.1.6/jar",
     "version": "1.1.6"
   },
-  "io.quarkiverse.operatorsdk:quarkus-operator-sdk-bundle-generator::jar:7.8.0": {
+  "io.quarkiverse.operatorsdk:quarkus-operator-sdk-bundle-generator::jar:8.0.0": {
     "artifactId": "quarkus-operator-sdk-bundle-generator",
     "classifier": "jar",
     "earliestVersion": "4.0.0.Beta1",
@@ -5499,11 +5499,11 @@
     "since": 1649967865000,
     "sinceMonth": 1648792800000,
     "sinceYear": 1641016800000,
-    "timestamp": 1785488481000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.operatorsdk/quarkus-operator-sdk-bundle-generator/7.8.0/jar",
-    "version": "7.8.0"
+    "timestamp": 1796140356000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.operatorsdk/quarkus-operator-sdk-bundle-generator/8.0.0/jar",
+    "version": "8.0.0"
   },
-  "io.quarkiverse.operatorsdk:quarkus-operator-sdk::jar:7.8.0": {
+  "io.quarkiverse.operatorsdk:quarkus-operator-sdk::jar:8.0.0": {
     "artifactId": "quarkus-operator-sdk",
     "classifier": "jar",
     "earliestVersion": "1.8.0.CR1",
@@ -5512,9 +5512,9 @@
     "since": 1615283705000,
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
-    "timestamp": 1785488481000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.operatorsdk/quarkus-operator-sdk/7.8.0/jar",
-    "version": "7.8.0"
+    "timestamp": 1796140356000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.operatorsdk/quarkus-operator-sdk/8.0.0/jar",
+    "version": "8.0.0"
   },
   "io.quarkiverse.oras:quarkus-oras::jar:0.9.1": {
     "artifactId": "quarkus-oras",
