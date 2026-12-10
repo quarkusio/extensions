@@ -136,7 +136,7 @@
     "url": "https://central.sonatype.com/artifact/com.hazelcast/quarkus-hazelcast-client/4.1.0/jar",
     "version": "4.1.0"
   },
-  "com.vaadin:vaadin-quarkus-extension::jar:25.3.8": {
+  "com.vaadin:vaadin-quarkus-extension::jar:25.3.10": {
     "artifactId": "vaadin-quarkus-extension",
     "classifier": "jar",
     "earliestVersion": "23.0.0",
@@ -145,9 +145,9 @@
     "since": 1646152803000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
-    "timestamp": 1796731211000,
-    "url": "https://central.sonatype.com/artifact/com.vaadin/vaadin-quarkus-extension/25.3.8/jar",
-    "version": "25.3.8"
+    "timestamp": 1796911545000,
+    "url": "https://central.sonatype.com/artifact/com.vaadin/vaadin-quarkus-extension/25.3.10/jar",
+    "version": "25.3.10"
   },
   "io.carbonintensity:quarkus-green-scheduler::jar:0.8.6": {
     "artifactId": "quarkus-green-scheduler",
@@ -4354,7 +4354,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.loggingsentry/quarkus-logging-sentry/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.lucene:quarkus-lucene::jar:2.3.0": {
+  "io.quarkiverse.lucene:quarkus-lucene::jar:3.0.0": {
     "artifactId": "quarkus-lucene",
     "classifier": "jar",
     "earliestVersion": "0.1",
@@ -4363,9 +4363,9 @@
     "since": 1614708149000,
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
-    "timestamp": 1694168196000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.lucene/quarkus-lucene/2.3.0/jar",
-    "version": "2.3.0"
+    "timestamp": 1796907609000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.lucene/quarkus-lucene/3.0.0/jar",
+    "version": "3.0.0"
   },
   "io.quarkiverse.mailpit:quarkus-mailpit::jar:4.0.1": {
     "artifactId": "quarkus-mailpit",
@@ -5643,7 +5643,7 @@
     "sinceMonth": 1675231200000,
     "sinceYear": 1672552800000,
     "timestamp": 1795098627000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/poi/quarkus-poi/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.poi/quarkus-poi/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.presidio:quarkus-presidio::jar:0.6.0": {
