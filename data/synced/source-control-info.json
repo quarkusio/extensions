@@ -1859,7 +1859,7 @@
     "extensionPathInRepo": "extensions/aws2-cw/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-cw/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-cw/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796851961274,
     "license": {
@@ -2138,7 +2138,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-aws2-eventbridge": {
     "allCompanies": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -2153,17 +2153,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 5,
+        "login": "jamesnetherton",
+        "name": "James Netherton",
+        "url": "https://github.com/jamesnetherton"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 1,
         "login": "Croway",
         "name": "Federico Mariani",
         "url": "https://github.com/Croway"
-      },
-      {
-        "contributions": 4,
-        "login": "jamesnetherton",
-        "name": "James Netherton",
-        "url": "https://github.com/jamesnetherton"
       },
       {
         "contributions": 1,
@@ -2184,7 +2184,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-eventbridge/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796528016008,
+    "lastUpdated": 1796960339139,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -2303,7 +2303,7 @@
     "extensionPathInRepo": "extensions/aws2-kinesis/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-kinesis/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-kinesis/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643014001,
     "license": {
@@ -3495,7 +3495,7 @@
     "extensionPathInRepo": "extensions/base64/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/base64/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/base64/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796679043981,
     "license": {
@@ -3664,7 +3664,7 @@
     "extensionPathInRepo": "extensions/beanio/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/beanio/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/beanio/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938434821,
     "license": {
@@ -3832,7 +3832,7 @@
     "extensionPathInRepo": "extensions/box/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/box/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/box/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643014289,
     "license": {
@@ -4503,7 +4503,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-cli-connector": {
     "allCompanies": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -4514,22 +4514,21 @@
       }
     ],
     "allSponsors": [
-      "Unknown",
-      "Red Hat & IBM"
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "contributions": 5,
+        "login": "jamesnetherton",
+        "name": "James Netherton",
+        "url": "https://github.com/jamesnetherton"
+      },
       {
         "company": "Red Hat & IBM",
         "contributions": 1,
         "login": "Croway",
         "name": "Federico Mariani",
         "url": "https://github.com/Croway"
-      },
-      {
-        "contributions": 4,
-        "login": "jamesnetherton",
-        "name": "James Netherton",
-        "url": "https://github.com/jamesnetherton"
       },
       {
         "company": "Red Hat & IBM",
@@ -4557,7 +4556,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/cli-connector/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 238,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796556655492,
+    "lastUpdated": 1796960341794,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -5545,7 +5544,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -5659,7 +5658,7 @@
     "extensionPathInRepo": "extensions/couchdb/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/couchdb/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/couchdb/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643014783,
     "license": {
@@ -6296,7 +6295,7 @@
     "extensionPathInRepo": "extensions/dataformat/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/dataformat/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/dataformat/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643015163,
     "license": {
@@ -6752,7 +6751,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-dfdl": {
     "allCompanies": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -6767,7 +6766,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 3,
+        "contributions": 4,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -6791,7 +6790,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/dfdl/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796592602767,
+    "lastUpdated": 1796960345004,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -7341,7 +7340,7 @@
     "extensionPathInRepo": "extensions/docling/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/docling/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/docling/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796851981720,
     "license": {
@@ -7634,7 +7633,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-elasticsearch-rest-client": {
     "allCompanies": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -7649,7 +7648,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 3,
+        "contributions": 4,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -7673,7 +7672,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/elasticsearch-rest-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796592598074,
+    "lastUpdated": 1796960342542,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -8790,7 +8789,7 @@
     "extensionPathInRepo": "extensions/ftp/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ftp/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ftp/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796700826807,
     "license": {
@@ -9006,7 +9005,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -9083,7 +9082,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-git": {
     "allCompanies": [
       {
-        "contributions": 6,
+        "contributions": 7,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -9098,16 +9097,16 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 5,
+        "login": "jamesnetherton",
+        "name": "James Netherton",
+        "url": "https://github.com/jamesnetherton"
+      },
+      {
         "contributions": 1,
         "login": "jiriOndrusek-agent",
         "name": "jiriOndrusek-agent",
         "url": "https://github.com/jiriOndrusek-agent"
-      },
-      {
-        "contributions": 4,
-        "login": "jamesnetherton",
-        "name": "James Netherton",
-        "url": "https://github.com/jamesnetherton"
       },
       {
         "contributions": 1,
@@ -9126,9 +9125,9 @@
     "extensionPathInRepo": "extensions/git/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/git/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/git/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796592589607,
+    "lastUpdated": 1796960339978,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -9342,7 +9341,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -9456,7 +9455,7 @@
     "extensionPathInRepo": "extensions/google-bigquery/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-bigquery/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-bigquery/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796816159347,
     "license": {
@@ -9564,7 +9563,7 @@
     "extensionPathInRepo": "extensions/google-drive/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-drive/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-drive/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796700827184,
     "license": {
@@ -9624,7 +9623,7 @@
     "extensionPathInRepo": "extensions-jvm/google-functions/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/google-functions/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/google-functions/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796765453050,
     "license": {
@@ -9894,7 +9893,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -10122,7 +10121,7 @@
     "extensionPathInRepo": "extensions/graphql/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/graphql/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/graphql/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643016005,
     "license": {
@@ -10176,7 +10175,7 @@
     "extensionPathInRepo": "extensions/grok/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/grok/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/grok/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796614512877,
     "license": {
@@ -10783,7 +10782,7 @@
     "extensionPathInRepo": "extensions/gson/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/gson/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/gson/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643016199,
     "license": {
@@ -11545,7 +11544,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -11917,7 +11916,7 @@
     "extensionPathInRepo": "extensions/ibm-watson-discovery/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ibm-watson-discovery/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ibm-watson-discovery/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796729470176,
     "license": {
@@ -11977,7 +11976,7 @@
     "extensionPathInRepo": "extensions/ibm-watson-language/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ibm-watson-language/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ibm-watson-language/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796643036441,
     "license": {
@@ -13903,7 +13902,7 @@
     "extensionPathInRepo": "extensions-jvm/jgroups-raft/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/jgroups-raft/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/jgroups-raft/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796679047673,
     "license": {
@@ -14875,7 +14874,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-jslt": {
     "allCompanies": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -14890,7 +14889,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -14914,7 +14913,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jslt/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796528017287,
+    "lastUpdated": 1796960340193,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -16428,7 +16427,7 @@
     "extensionPathInRepo": "extensions/kubernetes/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/kubernetes/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/kubernetes/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796679048704,
     "license": {
@@ -17359,7 +17358,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -17652,7 +17651,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-ldap": {
     "allCompanies": [
       {
-        "contributions": 6,
+        "contributions": 7,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -17667,7 +17666,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -17698,7 +17697,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/ldap/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 238,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796614513645,
+    "lastUpdated": 1796960340396,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -18157,7 +18156,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-lumberjack": {
     "allCompanies": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -18172,7 +18171,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 3,
+        "contributions": 4,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -18196,7 +18195,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/lumberjack/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796643017910,
+    "lastUpdated": 1796960340682,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -18626,7 +18625,7 @@
     "extensionPathInRepo": "extensions/mapstruct/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mapstruct/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mapstruct/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796816165317,
     "license": {
@@ -18697,13 +18696,13 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-mcp-server": {
     "allCompanies": [
       {
-        "contributions": 9,
+        "contributions": 11,
         "contributors": 3,
         "name": "Unknown"
       },
       {
-        "contributions": 6,
-        "contributors": 2,
+        "contributions": 7,
+        "contributors": 3,
         "name": "Red Hat & IBM"
       }
     ],
@@ -18712,6 +18711,19 @@
       "Red Hat & IBM"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "contributions": 6,
+        "login": "jamesnetherton",
+        "name": "James Netherton",
+        "url": "https://github.com/jamesnetherton"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 1,
+        "login": "ramu11",
+        "name": "Ramu",
+        "url": "https://github.com/ramu11"
+      },
       {
         "company": "Red Hat & IBM",
         "contributions": 3,
@@ -18724,12 +18736,6 @@
         "login": "jiriOndrusek-agent",
         "name": "jiriOndrusek-agent",
         "url": "https://github.com/jiriOndrusek-agent"
-      },
-      {
-        "contributions": 4,
-        "login": "jamesnetherton",
-        "name": "James Netherton",
-        "url": "https://github.com/jamesnetherton"
       },
       {
         "company": "Red Hat & IBM",
@@ -18750,7 +18756,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mcp-server/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796528030899,
+    "lastUpdated": 1796960354124,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -19161,7 +19167,7 @@
     "extensionPathInRepo": "extensions/milvus/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/milvus/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/milvus/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796765464231,
     "license": {
@@ -19719,7 +19725,7 @@
     "extensionPathInRepo": "extensions/mustache/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mustache/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mustache/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796700828195,
     "license": {
@@ -20276,7 +20282,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-oauth": {
     "allCompanies": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -20291,16 +20297,16 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 4,
+        "login": "jamesnetherton",
+        "name": "James Netherton",
+        "url": "https://github.com/jamesnetherton"
+      },
+      {
         "contributions": 1,
         "login": "jiriOndrusek-agent",
         "name": "jiriOndrusek-agent",
         "url": "https://github.com/jiriOndrusek-agent"
-      },
-      {
-        "contributions": 3,
-        "login": "jamesnetherton",
-        "name": "James Netherton",
-        "url": "https://github.com/jamesnetherton"
       },
       {
         "contributions": 1,
@@ -20321,7 +20327,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/oauth/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796556661768,
+    "lastUpdated": 1796960345908,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -22784,7 +22790,7 @@
     "extensionPathInRepo": "extensions-jvm/robotframework/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/robotframework/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/robotframework/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796873949835,
     "license": {
@@ -23451,7 +23457,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-shiro": {
     "allCompanies": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -23466,7 +23472,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 3,
+        "contributions": 4,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -23495,9 +23501,9 @@
     "extensionPathInRepo": "extensions/shiro/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/shiro/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/shiro/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796643018793,
+    "lastUpdated": 1796960341063,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -24113,7 +24119,7 @@
     "extensionPathInRepo": "extensions/solr/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/solr/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/solr/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796592592628,
     "license": {
@@ -24671,7 +24677,7 @@
     "extensionPathInRepo": "extensions/stax/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/stax/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/stax/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796765456906,
     "license": {
@@ -25553,7 +25559,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -25769,7 +25775,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -26633,7 +26639,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -27065,7 +27071,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -27929,7 +27935,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -30737,7 +30743,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938429076,
     "license": {
@@ -32395,7 +32401,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-tika": {
     "allCompanies": [
       {
-        "contributions": 7,
+        "contributions": 8,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -32410,7 +32416,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 5,
+        "contributions": 6,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -32432,9 +32438,9 @@
     "extensionPathInRepo": "extensions/tika/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tika/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tika/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796556654053,
+    "lastUpdated": 1796960341378,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -32503,7 +32509,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-tls-registry": {
     "allCompanies": [
       {
-        "contributions": 10,
+        "contributions": 11,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -32518,7 +32524,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 9,
+        "contributions": 10,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -32542,7 +32548,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tls-registry/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796592606970,
+    "lastUpdated": 1796960350734,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -32654,7 +32660,7 @@
     "extensionPathInRepo": "extensions/twitter/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/twitter/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/twitter/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796765457610,
     "license": {
@@ -32829,7 +32835,7 @@
     "extensionPathInRepo": "extensions/velocity/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/velocity/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/velocity/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796700829669,
     "license": {
@@ -33460,7 +33466,7 @@
     "extensionPathInRepo": "extensions/xj/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/xj/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/xj/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796851968487,
     "license": {
@@ -34103,7 +34109,7 @@
     "extensionPathInRepo": "extensions/zendesk/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/zendesk/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/zendesk/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 238,
+    "issues": 239,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796938434680,
     "license": {
@@ -34343,12 +34349,12 @@
   "https://github.com/apache/incubator-kie-drools,org.drools.drools-quarkus": {
     "allCompanies": [
       {
-        "contributions": 189,
+        "contributions": 187,
         "contributors": 26,
         "name": "Unknown"
       },
       {
-        "contributions": 42,
+        "contributions": 41,
         "contributors": 11,
         "name": "Red Hat & IBM"
       },
@@ -34371,6 +34377,11 @@
         "contributions": 2,
         "contributors": 1,
         "name": "The Apache Software Foundation"
+      },
+      {
+        "contributions": 1,
+        "contributors": 1,
+        "name": "THG-Product"
       },
       {
         "contributions": 1,
@@ -34398,11 +34409,42 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "company": "THG-Product",
+        "contributions": 1,
+        "login": "sharanggupta",
+        "name": "Sharang Gupta",
+        "url": "https://github.com/sharanggupta"
+      },
+      {
+        "contributions": 42,
+        "login": "tkobayas",
+        "name": "Toshiya Kobayashi",
+        "url": "https://github.com/tkobayas"
+      },
+      {
+        "contributions": 3,
+        "login": "eatmoreduck",
+        "name": "eatmoreduck 多吃鸭",
+        "url": "https://github.com/eatmoreduck"
+      },
+      {
         "company": "Red Hat & IBM",
-        "contributions": 13,
+        "contributions": 12,
         "login": "yesamer",
         "name": "Yeser Amer",
         "url": "https://github.com/yesamer"
+      },
+      {
+        "contributions": 15,
+        "login": "martinweiler",
+        "name": "Martin Weiler",
+        "url": "https://github.com/martinweiler"
+      },
+      {
+        "contributions": 2,
+        "login": "porcelli",
+        "name": "Alex Porcelli",
+        "url": "https://github.com/porcelli"
       },
       {
         "contributions": 16,
@@ -34424,12 +34466,6 @@
         "url": "https://github.com/pefernan"
       },
       {
-        "contributions": 2,
-        "login": "eatmoreduck",
-        "name": "eatmoreduck 多吃鸭",
-        "url": "https://github.com/eatmoreduck"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 9,
         "login": "abhijithumbe",
@@ -34443,28 +34479,10 @@
         "url": "https://github.com/Kusuma04-dev"
       },
       {
-        "contributions": 40,
-        "login": "tkobayas",
-        "name": "Toshiya Kobayashi",
-        "url": "https://github.com/tkobayas"
-      },
-      {
         "contributions": 8,
         "login": "drccrd",
         "name": "Daniel Clark",
         "url": "https://github.com/drccrd"
-      },
-      {
-        "contributions": 14,
-        "login": "martinweiler",
-        "name": "Martin Weiler",
-        "url": "https://github.com/martinweiler"
-      },
-      {
-        "contributions": 1,
-        "login": "porcelli",
-        "name": "Alex Porcelli",
-        "url": "https://github.com/porcelli"
       },
       {
         "company": "PiU",
@@ -34512,7 +34530,7 @@
         "url": "https://github.com/oscerd"
       },
       {
-        "contributions": 24,
+        "contributions": 23,
         "login": "athirakm94",
         "name": "athirakm94",
         "url": "https://github.com/athirakm94"
@@ -34562,7 +34580,7 @@
         "url": "https://github.com/josedee"
       },
       {
-        "contributions": 10,
+        "contributions": 7,
         "login": "AnnJoy23",
         "name": "ANN JOY",
         "url": "https://github.com/AnnJoy23"
@@ -34660,7 +34678,7 @@
         "url": "https://github.com/GopikaReghunath"
       },
       {
-        "contributions": 4,
+        "contributions": 1,
         "login": "ChinchuAjith",
         "name": "ChinchuAjith",
         "url": "https://github.com/ChinchuAjith"
@@ -34687,9 +34705,9 @@
         "url": "https://github.com/FredMencier"
       }
     ],
-    "issues": 274,
+    "issues": 273,
     "issuesUrl": "https://github.com/apache/incubator-kie-drools/issues",
-    "lastUpdated": 1796528024960,
+    "lastUpdated": 1796960346660,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -34821,22 +34839,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-agroal": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -34856,7 +34874,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -34928,6 +34946,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -34978,11 +35001,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -34999,11 +35017,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -35048,7 +35061,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -35099,27 +35112,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -35142,21 +35222,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -35187,20 +35254,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -35211,13 +35271,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -35241,14 +35294,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -35277,23 +35324,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -35493,13 +35528,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -35568,7 +35596,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -35611,7 +35639,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -35668,13 +35696,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -35722,7 +35743,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -35870,13 +35891,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -36126,25 +36140,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -36159,22 +36159,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-mariadb": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -36194,7 +36194,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -36266,6 +36266,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -36316,11 +36321,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -36337,11 +36337,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -36386,7 +36381,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -36437,27 +36432,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -36480,21 +36542,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -36525,20 +36574,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -36549,13 +36591,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -36579,14 +36614,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -36615,23 +36644,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -36831,13 +36848,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -36906,7 +36916,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -36949,7 +36959,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -37006,13 +37016,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -37060,7 +37063,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -37208,13 +37211,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -37464,25 +37460,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -37497,22 +37479,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-mongodb": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -37532,7 +37514,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -37604,6 +37586,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -37654,11 +37641,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -37675,11 +37657,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -37724,7 +37701,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -37775,27 +37752,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -37818,21 +37862,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -37863,20 +37894,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -37887,13 +37911,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -37917,14 +37934,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -37953,23 +37964,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -38169,13 +38168,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -38244,7 +38236,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -38287,7 +38279,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -38344,13 +38336,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -38398,7 +38383,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -38546,13 +38531,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -38802,25 +38780,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -38835,22 +38799,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-mysql": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -38870,7 +38834,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -38942,6 +38906,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -38992,11 +38961,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -39013,11 +38977,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -39062,7 +39021,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -39113,27 +39072,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -39156,21 +39182,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -39201,20 +39214,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -39225,13 +39231,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -39255,14 +39254,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -39291,23 +39284,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -39507,13 +39488,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -39582,7 +39556,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -39625,7 +39599,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -39682,13 +39656,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -39736,7 +39703,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -39884,13 +39851,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -40140,25 +40100,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -40173,22 +40119,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-postgres": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -40208,7 +40154,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -40280,6 +40226,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -40330,11 +40281,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -40351,11 +40297,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -40400,7 +40341,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -40451,27 +40392,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -40494,21 +40502,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -40539,20 +40534,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -40563,13 +40551,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -40593,14 +40574,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -40629,23 +40604,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -40845,13 +40808,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -40920,7 +40876,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -40963,7 +40919,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -41020,13 +40976,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -41074,7 +41023,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -41222,13 +41171,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -41478,25 +41420,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41511,22 +41439,22 @@
   "https://github.com/debezium/debezium,io.debezium.quarkus.quarkus-debezium-sqlserver": {
     "allCompanies": [
       {
-        "contributions": 726,
-        "contributors": 93,
-        "name": "Unknown"
-      },
-      {
-        "contributions": 702,
+        "contributions": 755,
         "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 327,
+        "contributions": 732,
+        "contributors": 94,
+        "name": "Unknown"
+      },
+      {
+        "contributions": 328,
         "contributors": 3,
         "name": "kakao"
       },
       {
-        "contributions": 66,
+        "contributions": 99,
         "contributors": 1,
         "name": "Cockroach Labs"
       },
@@ -41546,7 +41474,7 @@
         "name": "EnterpriseDB"
       },
       {
-        "contributions": 14,
+        "contributions": 12,
         "contributors": 1,
         "name": "NTT DATA"
       },
@@ -41618,6 +41546,11 @@
       {
         "contributions": 4,
         "contributors": 1,
+        "name": "SWE Database Kernel"
+      },
+      {
+        "contributions": 4,
+        "contributors": 1,
         "name": "Optym"
       },
       {
@@ -41668,11 +41601,6 @@
       {
         "contributions": 3,
         "contributors": 1,
-        "name": "SWE Database Kernel"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
         "name": "PlanetScale"
       },
       {
@@ -41689,11 +41617,6 @@
         "contributions": 3,
         "contributors": 1,
         "name": "Migrationsverket"
-      },
-      {
-        "contributions": 3,
-        "contributors": 1,
-        "name": "Traveloka"
       },
       {
         "contributions": 2,
@@ -41738,7 +41661,7 @@
       {
         "contributions": 1,
         "contributors": 1,
-        "name": "oracle database"
+        "name": "Oracle Database"
       },
       {
         "contributions": 1,
@@ -41789,27 +41712,94 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Jack Henry"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Tarantool"
       }
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 458,
+        "login": "Naros",
+        "name": "Chris Cranford",
+        "url": "https://github.com/Naros"
+      },
+      {
+        "contributions": 160,
+        "login": "roldanbob",
+        "name": "roldanbob",
+        "url": "https://github.com/roldanbob"
+      },
+      {
+        "company": "SWE Database Kernel",
+        "contributions": 4,
+        "login": "anlowee",
+        "name": "Xiaochong(Eddy) Wei",
+        "url": "https://github.com/anlowee"
+      },
+      {
+        "company": "Cockroach Labs",
+        "contributions": 99,
+        "login": "viragtripathi",
+        "name": "Virag Tripathi",
+        "url": "https://github.com/viragtripathi"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 38,
+        "login": "mfvitale",
+        "name": "Fiore Mario Vitale",
+        "url": "https://github.com/mfvitale"
+      },
+      {
+        "contributions": 64,
+        "login": "bhuvan-somisetty",
+        "name": "Bhuvan Somisetty ",
+        "url": "https://github.com/bhuvan-somisetty"
+      },
+      {
+        "company": "kakao",
+        "contributions": 43,
+        "login": "sundongkim-dev",
+        "name": "Paul_Kim",
+        "url": "https://github.com/sundongkim-dev"
+      },
+      {
+        "contributions": 47,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 93,
+        "login": "jpechane",
+        "name": "Jiri Pechanec",
+        "url": "https://github.com/jpechane"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 15,
+        "login": "rk3rn3r",
+        "name": "René Kerner",
+        "url": "https://github.com/rk3rn3r"
+      },
+      {
+        "contributions": 1,
+        "login": "mightbeanshuu",
+        "name": "anshu0927",
+        "url": "https://github.com/mightbeanshuu"
+      },
+      {
+        "contributions": 2,
+        "login": "felixdoerre",
+        "name": "felixdoerre",
+        "url": "https://github.com/felixdoerre"
+      },
       {
         "company": "Optym",
         "contributions": 4,
         "login": "adityasipani",
         "name": "Aditya Sipani",
         "url": "https://github.com/adityasipani"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 35,
-        "login": "mfvitale",
-        "name": "Fiore Mario Vitale",
-        "url": "https://github.com/mfvitale"
       },
       {
         "company": "Redis",
@@ -41832,21 +41822,8 @@
         "url": "https://github.com/JustMaris"
       },
       {
-        "contributions": 62,
-        "login": "bhuvan-somisetty",
-        "name": "Bhuvan Somisetty ",
-        "url": "https://github.com/bhuvan-somisetty"
-      },
-      {
         "company": "Red Hat & IBM",
-        "contributions": 410,
-        "login": "Naros",
-        "name": "Chris Cranford",
-        "url": "https://github.com/Naros"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 81,
+        "contributions": 80,
         "login": "vjuranek",
         "name": "Vojtěch Juránek",
         "url": "https://github.com/vjuranek"
@@ -41877,20 +41854,13 @@
         "url": "https://github.com/rajusurarapu149"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 95,
-        "login": "jpechane",
-        "name": "Jiri Pechanec",
-        "url": "https://github.com/jpechane"
-      },
-      {
         "contributions": 2,
         "login": "marmichalski",
         "name": "Marcin Michalski",
         "url": "https://github.com/marmichalski"
       },
       {
-        "company": "oracle database",
+        "company": "Oracle Database",
         "contributions": 1,
         "login": "itsKarad",
         "name": "Aditya Karad",
@@ -41901,13 +41871,6 @@
         "login": "Maxbey",
         "name": "Maksim Beiner",
         "url": "https://github.com/Maxbey"
-      },
-      {
-        "company": "Cockroach Labs",
-        "contributions": 66,
-        "login": "viragtripathi",
-        "name": "Virag Tripathi",
-        "url": "https://github.com/viragtripathi"
       },
       {
         "company": "Red Hat & IBM",
@@ -41931,14 +41894,8 @@
       {
         "contributions": 1,
         "login": "CharoenwitKunna",
-        "name": "Chareonwit Kunna",
+        "name": "Charoenwit Kunna",
         "url": "https://github.com/CharoenwitKunna"
-      },
-      {
-        "contributions": 1,
-        "login": "felixdoerre",
-        "name": "felixdoerre",
-        "url": "https://github.com/felixdoerre"
       },
       {
         "contributions": 16,
@@ -41967,23 +41924,11 @@
         "url": "https://github.com/vatsalyagoel"
       },
       {
-        "contributions": 158,
-        "login": "roldanbob",
-        "name": "roldanbob",
-        "url": "https://github.com/roldanbob"
-      },
-      {
         "company": "Red Hat & IBM",
         "contributions": 10,
         "login": "AlvarVG",
         "name": "Alvar Viana Gomez",
         "url": "https://github.com/AlvarVG"
-      },
-      {
-        "contributions": 43,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "contributions": 2,
@@ -42183,13 +42128,6 @@
         "url": "https://github.com/DDINGJOO"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 10,
-        "login": "rk3rn3r",
-        "name": "René Kerner",
-        "url": "https://github.com/rk3rn3r"
-      },
-      {
         "company": "Slack",
         "contributions": 4,
         "login": "twthorn",
@@ -42258,7 +42196,7 @@
         "url": "https://github.com/JosipVukoja"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "login": "100maygupta",
         "name": "Saumay Gupta",
         "url": "https://github.com/100maygupta"
@@ -42301,7 +42239,7 @@
         "url": "https://github.com/Abhishek-Gawande"
       },
       {
-        "contributions": 6,
+        "contributions": 3,
         "login": "KMohnishM",
         "name": "Kodukulla Mohnish Mythreya",
         "url": "https://github.com/KMohnishM"
@@ -42358,13 +42296,6 @@
         "url": "https://github.com/Binayak490-cyber"
       },
       {
-        "company": "SWE Database Kernel",
-        "contributions": 3,
-        "login": "anlowee",
-        "name": "Xiaochong(Eddy) Wei",
-        "url": "https://github.com/anlowee"
-      },
-      {
         "company": "confluentinc",
         "contributions": 5,
         "login": "sangeet259",
@@ -42412,7 +42343,7 @@
       },
       {
         "company": "NTT DATA",
-        "contributions": 14,
+        "contributions": 12,
         "login": "atorik",
         "name": "Atsushi Torikoshi",
         "url": "https://github.com/atorik"
@@ -42560,13 +42491,6 @@
         "login": "bisbeb",
         "name": "Björn Bärtschi",
         "url": "https://github.com/bisbeb"
-      },
-      {
-        "company": "kakao",
-        "contributions": 42,
-        "login": "sundongkim-dev",
-        "name": "Paul_Kim",
-        "url": "https://github.com/sundongkim-dev"
       },
       {
         "company": "The Apache Software Foundation",
@@ -42816,25 +42740,11 @@
         "login": "henryxparker",
         "name": "Henry Parker",
         "url": "https://github.com/henryxparker"
-      },
-      {
-        "company": "Tarantool",
-        "contributions": 1,
-        "login": "Alex-pvl",
-        "name": "Aleksandr Pavlyuk",
-        "url": "https://github.com/Alex-pvl"
-      },
-      {
-        "company": "Traveloka",
-        "contributions": 3,
-        "login": "vincadrn",
-        "name": "Vincentius Adrian",
-        "url": "https://github.com/vincadrn"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium/issues",
-    "lastUpdated": 1796528040061,
+    "lastUpdated": 1796960360792,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -42849,12 +42759,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.debezium-quarkus-hibernate-cache": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -42879,17 +42789,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -42947,7 +42857,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -42955,7 +42865,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43010,12 +42920,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-agroal": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43040,17 +42950,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43108,7 +43018,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43116,7 +43026,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43131,12 +43041,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-db2": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43161,17 +43071,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43229,7 +43139,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43237,7 +43147,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43252,12 +43162,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-engine": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43282,17 +43192,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43350,7 +43260,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43358,7 +43268,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43373,12 +43283,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mariadb": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43403,17 +43313,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43471,7 +43381,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43479,7 +43389,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43494,12 +43404,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mongodb": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43524,17 +43434,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43592,7 +43502,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43600,7 +43510,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43615,12 +43525,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mysql": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43645,17 +43555,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43713,7 +43623,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43721,7 +43631,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43736,12 +43646,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-oracle": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43766,17 +43676,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43834,7 +43744,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43842,7 +43752,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43857,12 +43767,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-postgres": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -43887,17 +43797,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -43955,7 +43865,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -43963,7 +43873,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -43978,12 +43888,12 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-sqlserver": {
     "allCompanies": [
       {
-        "contributions": 97,
+        "contributions": 96,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 47,
+        "contributions": 51,
         "contributors": 3,
         "name": "Unknown"
       },
@@ -44008,17 +43918,17 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 49,
+        "login": "debezium-builder",
+        "name": "Debezium Builder",
+        "url": "https://github.com/debezium-builder"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 24,
         "login": "Naros",
         "name": "Chris Cranford",
         "url": "https://github.com/Naros"
-      },
-      {
-        "contributions": 45,
-        "login": "debezium-builder",
-        "name": "Debezium Builder",
-        "url": "https://github.com/debezium-builder"
       },
       {
         "company": "databricks",
@@ -44076,7 +43986,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "vsantonastaso",
         "name": "Vincenzo Santonastaso",
         "url": "https://github.com/vsantonastaso"
@@ -44084,7 +43994,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796528027268,
+    "lastUpdated": 1796960349413,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -53421,13 +53331,24 @@
         "contributions": 4,
         "contributors": 1,
         "name": "Unknown"
+      },
+      {
+        "contributions": 2,
+        "contributors": 1,
+        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
-      "TurnPost",
-      "Unknown"
+      "TurnPost"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 2,
+        "login": "gastaldi",
+        "name": "George Gastaldi",
+        "url": "https://github.com/gastaldi"
+      },
       {
         "company": "TurnPost",
         "contributions": 6,
@@ -53447,7 +53368,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-authzed-client/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 9,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-authzed-client/issues",
-    "lastUpdated": 1796556654632,
+    "lastUpdated": 1796960342056,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54514,7 +54435,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-barcode/issues",
-    "lastUpdated": 1796614517681,
+    "lastUpdated": 1796960343860,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54571,7 +54492,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-barcode/issues",
-    "lastUpdated": 1796614517681,
+    "lastUpdated": 1796960343860,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54628,7 +54549,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-barcode/issues",
-    "lastUpdated": 1796614517681,
+    "lastUpdated": 1796960343860,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54685,7 +54606,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-barcode/issues",
-    "lastUpdated": 1796614517681,
+    "lastUpdated": 1796960343860,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -55289,7 +55210,7 @@
     "extensionPathInRepo": "",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-cucumber/blob/main/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-cucumber/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 14,
+    "issues": 10,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cucumber/issues",
     "lastUpdated": 1796787561596,
     "license": {
@@ -55955,7 +55876,7 @@
         "url": "https://github.com/JinyuChen97"
       }
     ],
-    "issues": 57,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
     "lastUpdated": 1796679039462,
     "license": {
@@ -57499,9 +57420,9 @@
     "extensionPathInRepo": "durable-kubernetes/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/durable-kubernetes/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/durable-kubernetes/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 54,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
-    "lastUpdated": 1796528025744,
+    "lastUpdated": 1796960347439,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -57761,7 +57682,7 @@
         "url": "https://github.com/omatheusmesmo"
       }
     ],
-    "issues": 54,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1796679068147,
     "license": {
@@ -58181,7 +58102,7 @@
     "extensionPathInRepo": "oidc/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/oidc/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/oidc/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 54,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1796765477021,
     "license": {
@@ -58920,7 +58841,7 @@
     "extensionPathInRepo": "runner/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/runner/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/runner/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 54,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1796787574839,
     "license": {
@@ -70554,7 +70475,7 @@
         "url": "https://github.com/hkimoum"
       }
     ],
-    "issues": 177,
+    "issues": 173,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1796643029348,
     "license": {
@@ -73956,7 +73877,7 @@
         "url": "https://github.com/hkimoum"
       }
     ],
-    "issues": 177,
+    "issues": 173,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1796643029348,
     "license": {
@@ -78910,7 +78831,7 @@
         "url": "https://github.com/hkimoum"
       }
     ],
-    "issues": 177,
+    "issues": 173,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1796643029348,
     "license": {
@@ -82312,7 +82233,7 @@
         "url": "https://github.com/hkimoum"
       }
     ],
-    "issues": 177,
+    "issues": 173,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1796643029348,
     "license": {
@@ -86275,7 +86196,7 @@
         "url": "https://github.com/hkimoum"
       }
     ],
-    "issues": 177,
+    "issues": 173,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1796643029348,
     "license": {
@@ -89463,7 +89384,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-logging-splunk/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 10,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-logging-splunk/issues",
-    "lastUpdated": 1796592581577,
+    "lastUpdated": 1796960337353,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -94603,7 +94524,7 @@
     "extensionPathInRepo": "bundle-generator/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-operator-sdk/blob/main/bundle-generator/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-operator-sdk/blob/main/bundle-generator/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 27,
+    "issues": 28,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-operator-sdk/issues",
     "lastUpdated": 1796729456021,
     "license": {
@@ -95033,7 +94954,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-primefaces/blob/main/quarkus-primefaces/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 3,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-primefaces/issues",
-    "lastUpdated": 1796643013067,
+    "lastUpdated": 1796960338611,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -95339,7 +95260,7 @@
     ],
     "issues": 7,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-qute-web/issues",
-    "lastUpdated": 1796556655959,
+    "lastUpdated": 1796960342212,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -95746,7 +95667,7 @@
     "extensionPathInRepo": "",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-renarde/blob/main/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-renarde/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 49,
+    "issues": 48,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-renarde/issues",
     "lastUpdated": 1796938423211,
     "license": {
@@ -97177,7 +97098,7 @@
         "url": "https://github.com/mathecruz"
       }
     ],
-    "issues": 113,
+    "issues": 114,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-roq/issues",
     "lastUpdated": 1796816171122,
     "license": {
@@ -98374,7 +98295,7 @@
         "url": "https://github.com/mathecruz"
       }
     ],
-    "issues": 113,
+    "issues": 114,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-roq/issues",
     "lastUpdated": 1796816171122,
     "license": {
@@ -106509,7 +106430,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/amazon-lambda-rest/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 38,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Famazon-lambda",
-    "lastUpdated": 1796556640658,
+    "lastUpdated": 1796960335026,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -110245,7 +110166,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/avro/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 21,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+avro",
-    "lastUpdated": 1796556639807,
+    "lastUpdated": 1796960334798,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -117572,7 +117493,7 @@
         "url": "https://github.com/atharv01h"
       }
     ],
-    "issues": 60,
+    "issues": 63,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fcontainer-image",
     "lastUpdated": 1796816149358,
     "license": {
@@ -133530,8 +133451,8 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-devservices": {
     "allCompanies": [
       {
-        "contributions": 20,
-        "contributors": 11,
+        "contributions": 18,
+        "contributors": 10,
         "name": "Red Hat & IBM"
       },
       {
@@ -133642,7 +133563,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "yrodiere",
         "name": "Yoann Rodière",
         "url": "https://github.com/yrodiere"
@@ -133667,13 +133588,6 @@
         "login": "stalep",
         "name": "Ståle Pedersen",
         "url": "https://github.com/stalep"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "cescoffier",
-        "name": "Clement Escoffier",
-        "url": "https://github.com/cescoffier"
       }
     ],
     "extensionPathInRepo": "extensions/devservices/",
@@ -133681,7 +133595,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/devservices/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 82,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+devservices",
-    "lastUpdated": 1796643036602,
+    "lastUpdated": 1796960345406,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -138048,7 +137962,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/flyway-mysql/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+flyway-mysql",
-    "lastUpdated": 1796556657395,
+    "lastUpdated": 1796960343154,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -166251,7 +166165,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-search-backend-elasticsearch-common/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 14,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-search",
-    "lastUpdated": 1796528022302,
+    "lastUpdated": 1796960344387,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -168028,7 +167942,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-search-orm-elasticsearch/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 14,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-search",
-    "lastUpdated": 1796528011957,
+    "lastUpdated": 1796960335349,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -172143,7 +172057,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jaxp/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 3,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+jaxp",
-    "lastUpdated": 1796592576914,
+    "lastUpdated": 1796960335339,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -187445,9 +187359,9 @@
     "extensionPathInRepo": "extensions/jfr/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jfr/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jfr/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 13,
+    "issues": 14,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+jfr",
-    "lastUpdated": 1796556657107,
+    "lastUpdated": 1796960343300,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -220317,7 +220231,7 @@
     "extensionPathInRepo": "extensions/quartz/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/quartz/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/quartz/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 10,
+    "issues": 8,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fscheduler",
     "lastUpdated": 1796679035811,
     "license": {
@@ -220345,7 +220259,7 @@
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 1,
+        "contributions": 2,
         "contributors": 1,
         "name": "PID 1"
       },
@@ -220370,18 +220284,18 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "company": "PID 1",
+        "contributions": 2,
+        "login": "jnbdz",
+        "name": "Jean-Nicolas Boulay Desjardins",
+        "url": "https://github.com/jnbdz"
+      },
+      {
         "company": "Red Hat & IBM",
         "contributions": 9,
         "login": "mkouba",
         "name": "Martin Kouba",
         "url": "https://github.com/mkouba"
-      },
-      {
-        "company": "PID 1",
-        "contributions": 1,
-        "login": "jnbdz",
-        "name": "Jean-Nicolas Boulay Desjardins",
-        "url": "https://github.com/jnbdz"
       },
       {
         "company": "Red Hat & IBM",
@@ -220444,7 +220358,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/qute/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 47,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fqute",
-    "lastUpdated": 1796643007913,
+    "lastUpdated": 1796960336389,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -220855,7 +220769,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/reactive-oracle-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+reactive-oracle-client",
-    "lastUpdated": 1796643011618,
+    "lastUpdated": 1796960337921,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -329063,7 +328977,7 @@
     "extensionPathInRepo": "extensions/smallrye-graphql-client/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-graphql-client/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-graphql-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 107,
+    "issues": 110,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fgraphql,area%2Fsmallrye",
     "lastUpdated": 1796816153636,
     "license": {
@@ -330971,7 +330885,7 @@
         "url": "https://github.com/atharv01h"
       }
     ],
-    "issues": 104,
+    "issues": 107,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsmallrye",
     "lastUpdated": 1796816149358,
     "license": {
@@ -336894,7 +336808,7 @@
     "extensionPathInRepo": "extensions/spring-boot-properties/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/spring-boot-properties/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/spring-boot-properties/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 34,
+    "issues": 32,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fspring",
     "lastUpdated": 1796851954600,
     "license": {
@@ -337366,7 +337280,7 @@
     "extensionPathInRepo": "extensions/spring-security/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/spring-security/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/spring-security/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 34,
+    "issues": 32,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fspring",
     "lastUpdated": 1796765442596,
     "license": {
@@ -348352,7 +348266,7 @@
         "url": "https://github.com/atharv01h"
       }
     ],
-    "issues": 61,
+    "issues": 70,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fvertx",
     "lastUpdated": 1796816149358,
     "license": {
