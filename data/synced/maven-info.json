@@ -1829,7 +1829,7 @@
     "sinceMonth": 1725170400000,
     "sinceYear": 1704088800000,
     "timestamp": 1793361658000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/couchbase/quarkus-couchbase/1.5.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.couchbase/quarkus-couchbase/1.5.0/jar",
     "version": "1.5.0"
   },
   "io.quarkiverse.cucumber:quarkus-cucumber::jar:2.1.0": {
@@ -2089,7 +2089,7 @@
     "sinceMonth": 1788242400000,
     "sinceYear": 1767247200000,
     "timestamp": 1795058405000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/desktop/quarkus-desktop-swing/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.desktop/quarkus-desktop-swing/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.desktop:quarkus-desktop-swt::jar:1.0.0": {
@@ -2313,7 +2313,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-durable-kubernetes/1.1.3/jar",
     "version": "1.1.3"
   },
-  "io.quarkiverse.flow:quarkus-flow-grpc::jar:1.5.0": {
+  "io.quarkiverse.flow:quarkus-flow-grpc::jar:1.5.1": {
     "artifactId": "quarkus-flow-grpc",
     "classifier": "jar",
     "earliestVersion": "0.11.0",
@@ -2322,9 +2322,9 @@
     "since": 1782331917000,
     "sinceMonth": 1780293600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1796422483000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-grpc/1.5.0/jar",
-    "version": "1.5.0"
+    "timestamp": 1797100857000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-grpc/1.5.1/jar",
+    "version": "1.5.1"
   },
   "io.quarkiverse.flow:quarkus-flow-jpa::jar:1.1.3": {
     "artifactId": "quarkus-flow-jpa",
@@ -2378,7 +2378,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-mvstore/1.1.3/jar",
     "version": "1.1.3"
   },
-  "io.quarkiverse.flow:quarkus-flow-oidc::jar:1.5.0": {
+  "io.quarkiverse.flow:quarkus-flow-oidc::jar:1.5.1": {
     "artifactId": "quarkus-flow-oidc",
     "classifier": "jar",
     "earliestVersion": "0.13.0",
@@ -2387,11 +2387,11 @@
     "since": 1784337226000,
     "sinceMonth": 1782885600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1796422484000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-oidc/1.5.0/jar",
-    "version": "1.5.0"
+    "timestamp": 1797100857000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-oidc/1.5.1/jar",
+    "version": "1.5.1"
   },
-  "io.quarkiverse.flow:quarkus-flow-opentelemetry::jar:1.5.0": {
+  "io.quarkiverse.flow:quarkus-flow-opentelemetry::jar:1.5.1": {
     "artifactId": "quarkus-flow-opentelemetry",
     "classifier": "jar",
     "earliestVersion": "0.16.0",
@@ -2400,9 +2400,9 @@
     "since": 1787158645000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1796422484000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-opentelemetry/1.5.0/jar",
-    "version": "1.5.0"
+    "timestamp": 1797100857000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-opentelemetry/1.5.1/jar",
+    "version": "1.5.1"
   },
   "io.quarkiverse.flow:quarkus-flow-persistence-common::jar:1.1.3": {
     "artifactId": "quarkus-flow-persistence-common",
@@ -2469,7 +2469,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow-scheduler/1.1.3/jar",
     "version": "1.1.3"
   },
-  "io.quarkiverse.flow:quarkus-flow::jar:1.5.0": {
+  "io.quarkiverse.flow:quarkus-flow::jar:1.5.1": {
     "artifactId": "quarkus-flow",
     "classifier": "jar",
     "earliestVersion": "0.1.1",
@@ -2478,9 +2478,9 @@
     "since": 1761356110000,
     "sinceMonth": 1759298400000,
     "sinceYear": 1735711200000,
-    "timestamp": 1796422484000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow/1.5.0/jar",
-    "version": "1.5.0"
+    "timestamp": 1797100858000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow/1.5.1/jar",
+    "version": "1.5.1"
   },
   "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:1.0.0": {
     "artifactId": "quarkus-fluentjdbc",
@@ -3067,7 +3067,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.jdbc/quarkus-jdbc-sqlite4j/0.0.8/jar",
     "version": "0.0.8"
   },
-  "io.quarkiverse.jdbc:quarkus-jdbc-sqlite::jar:3.0.11": {
+  "io.quarkiverse.jdbc:quarkus-jdbc-sqlite::jar:4.0.0": {
     "artifactId": "quarkus-jdbc-sqlite",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -3076,9 +3076,9 @@
     "since": 1652956735000,
     "sinceMonth": 1651384800000,
     "sinceYear": 1641016800000,
-    "timestamp": 1727909015000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jdbc/quarkus-jdbc-sqlite/3.0.11/jar",
-    "version": "3.0.11"
+    "timestamp": 1797179436000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jdbc/quarkus-jdbc-sqlite/4.0.0/jar",
+    "version": "4.0.0"
   },
   "io.quarkiverse.jdbi:quarkus-jdbi::jar:2.0.1": {
     "artifactId": "quarkus-jdbi",
@@ -4876,7 +4876,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-flyway/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-flyway/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-moments::jar:1.0.0": {
@@ -4902,7 +4902,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-observability/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-observability/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith::jar:1.0.0": {
