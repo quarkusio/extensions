@@ -183,7 +183,7 @@
         "url": "https://github.com/w3lld1"
       }
     ],
-    "issues": 159,
+    "issues": 146,
     "issuesUrl": "https://github.com/citrusframework/citrus/issues",
     "lastUpdated": 1797161491844,
     "license": {
@@ -509,7 +509,7 @@
     "extensionPathInRepo": "extensions/a2a/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/a2a/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/a2a/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197563064,
     "license": {
@@ -757,11 +757,6 @@
         "contributions": 7,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -785,13 +780,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/arangodb/",
@@ -799,7 +787,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/arangodb/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988801485,
+    "lastUpdated": 1797370477872,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -881,7 +869,7 @@
     "extensionPathInRepo": "extensions-jvm/asn1/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/asn1/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/asn1/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111148759,
     "license": {
@@ -1290,7 +1278,7 @@
     "extensionPathInRepo": "extensions/avro/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/avro/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/avro/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197543563,
     "license": {
@@ -1685,8 +1673,8 @@
         "name": "Unknown"
       },
       {
-        "contributions": 2,
-        "contributors": 2,
+        "contributions": 1,
+        "contributors": 1,
         "name": "Red Hat & IBM"
       }
     ],
@@ -1712,21 +1700,14 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/aws2-athena/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-athena/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-athena/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797046663614,
+    "lastUpdated": 1797370478340,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -1860,8 +1841,8 @@
         "name": "Unknown"
       },
       {
-        "contributions": 2,
-        "contributors": 2,
+        "contributions": 1,
+        "contributors": 1,
         "name": "Red Hat & IBM"
       }
     ],
@@ -1893,13 +1874,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/aws2-ec2/",
@@ -1907,7 +1881,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-ec2/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938425016,
+    "lastUpdated": 1797370478585,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -1927,8 +1901,8 @@
         "name": "Unknown"
       },
       {
-        "contributions": 2,
-        "contributors": 2,
+        "contributions": 1,
+        "contributors": 1,
         "name": "Red Hat & IBM"
       }
     ],
@@ -1960,13 +1934,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/aws2-ecs/",
@@ -1974,7 +1941,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-ecs/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988801891,
+    "lastUpdated": 1797370478280,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -2297,7 +2264,7 @@
     "extensionPathInRepo": "extensions/aws2-lambda/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-lambda/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-lambda/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075066128,
     "license": {
@@ -2761,7 +2728,7 @@
     "extensionPathInRepo": "extensions/aws2-translate/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-translate/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/aws2-translate/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796988802478,
     "license": {
@@ -2809,7 +2776,7 @@
     "extensionPathInRepo": "extensions-jvm/azure-cosmosdb/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/azure-cosmosdb/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/azure-cosmosdb/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111149571,
     "license": {
@@ -2851,7 +2818,7 @@
     "extensionPathInRepo": "extensions/azure-eventhubs/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-eventhubs/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-eventhubs/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111149588,
     "license": {
@@ -2871,11 +2838,6 @@
         "contributions": 6,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -2899,21 +2861,14 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions-jvm/azure-files/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/azure-files/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/azure-files/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024762927,
+    "lastUpdated": 1797370494941,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -2959,7 +2914,7 @@
     "extensionPathInRepo": "extensions/azure-key-vault/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-key-vault/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-key-vault/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305948690,
     "license": {
@@ -3001,7 +2956,7 @@
     "extensionPathInRepo": "extensions/azure-servicebus/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-servicebus/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/azure-servicebus/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075066291,
     "license": {
@@ -3207,11 +3162,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -3229,13 +3179,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/base64/",
@@ -3243,7 +3186,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/base64/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024747632,
+    "lastUpdated": 1797370478949,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -3322,11 +3265,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -3344,13 +3282,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/bean-validator/",
@@ -3358,7 +3289,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/bean-validator/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988802514,
+    "lastUpdated": 1797370478950,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -3488,7 +3419,7 @@
     "extensionPathInRepo": "extensions-jvm/bonita/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/bonita/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/bonita/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305948689,
     "license": {
@@ -3532,7 +3463,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/box/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797075066387,
+    "lastUpdated": 1797370479362,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -4103,11 +4034,6 @@
         "contributions": 6,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -4131,13 +4057,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions-jvm/chunk/",
@@ -4145,7 +4064,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/chunk/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938425664,
+    "lastUpdated": 1797370479509,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -4258,7 +4177,7 @@
     "extensionPathInRepo": "extensions-jvm/cli-debug/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/cli-debug/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/cli-debug/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797024764941,
     "license": {
@@ -4300,7 +4219,7 @@
     "extensionPathInRepo": "extensions/cloudevents/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/cloudevents/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/cloudevents/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797334476923,
     "license": {
@@ -4384,7 +4303,7 @@
     "extensionPathInRepo": "extensions-jvm/coap/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/coap/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/coap/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797283904471,
     "license": {
@@ -4541,7 +4460,7 @@
     "extensionPathInRepo": "extensions/consul/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/consul/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/consul/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248171238,
     "license": {
@@ -4601,7 +4520,7 @@
     "extensionPathInRepo": "extensions/controlbus/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/controlbus/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/controlbus/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797024748429,
     "license": {
@@ -4918,7 +4837,7 @@
     "extensionPathInRepo": "extensions-core/core/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-core/core/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-core/core/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111150708,
     "license": {
@@ -5345,7 +5264,7 @@
     "extensionPathInRepo": "extensions/crypto/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/crypto/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/crypto/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046664556,
     "license": {
@@ -5970,7 +5889,7 @@
     "extensionPathInRepo": "extensions/debezium-mongodb/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/debezium-mongodb/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/debezium-mongodb/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797024748735,
     "license": {
@@ -6032,11 +5951,6 @@
         "contributions": 7,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -6054,13 +5968,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/debezium-oracle/",
@@ -6068,7 +5975,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/debezium-oracle/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938443930,
+    "lastUpdated": 1797370495806,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -6555,11 +6462,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -6577,13 +6479,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/direct/",
@@ -6591,7 +6486,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/direct/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988803049,
+    "lastUpdated": 1797370479790,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -6631,7 +6526,7 @@
     "extensionPathInRepo": "extensions/disruptor/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/disruptor/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/disruptor/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248171677,
     "license": {
@@ -6997,7 +6892,7 @@
     "extensionPathInRepo": "extensions/elasticsearch/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/elasticsearch/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/elasticsearch/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248176952,
     "license": {
@@ -7683,7 +7578,7 @@
     "extensionPathInRepo": "extensions/file/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/file/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/file/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111151703,
     "license": {
@@ -7827,7 +7722,7 @@
     "extensionPathInRepo": "extensions/flatpack/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/flatpack/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/flatpack/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248172426,
     "license": {
@@ -7929,7 +7824,7 @@
     "extensionPathInRepo": "extensions/fop/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/fop/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/fop/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111151903,
     "license": {
@@ -8338,7 +8233,7 @@
     "extensionPathInRepo": "extensions/geocoder/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/geocoder/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/geocoder/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796988803386,
     "license": {
@@ -8711,7 +8606,7 @@
     "extensionPathInRepo": "extensions/google-bigquery/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-bigquery/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-bigquery/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797219652590,
     "license": {
@@ -8753,7 +8648,7 @@
     "extensionPathInRepo": "extensions/google-calendar/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-calendar/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-calendar/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797133198627,
     "license": {
@@ -8875,11 +8770,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -8897,13 +8787,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/google-mail/",
@@ -8911,7 +8794,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/google-mail/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938430090,
+    "lastUpdated": 1797370480908,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -9643,7 +9526,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -9946,11 +9829,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -9968,13 +9846,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/gson/",
@@ -9982,7 +9853,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/gson/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797046665142,
+    "lastUpdated": 1797370480562,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -10756,14 +10627,9 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-hl7": {
     "allCompanies": [
       {
-        "contributions": 7,
+        "contributions": 9,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -10771,7 +10637,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 6,
+        "contributions": 8,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -10781,21 +10647,14 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/hl7/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/hl7/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/hl7/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988803997,
+    "lastUpdated": 1797370480689,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -10889,7 +10748,7 @@
     "extensionPathInRepo": "extensions-core/http-common/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-core/http-common/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-core/http-common/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046665560,
     "license": {
@@ -11538,7 +11397,7 @@
     "extensionPathInRepo": "extensions/infinispan-cluster-service/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/infinispan-cluster-service/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/infinispan-cluster-service/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075081122,
     "license": {
@@ -12079,7 +11938,7 @@
     "extensionPathInRepo": "extensions/jacksonxml/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jacksonxml/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jacksonxml/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248173447,
     "license": {
@@ -12140,7 +11999,7 @@
     "extensionPathInRepo": "extensions/jasypt/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jasypt/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jasypt/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797024749807,
     "license": {
@@ -12224,7 +12083,7 @@
     "extensionPathInRepo": "extensions-jvm/javascript/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/javascript/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/javascript/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797133203478,
     "license": {
@@ -13261,11 +13120,6 @@
         "contributions": 7,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -13289,21 +13143,14 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/jq/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jq/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jq/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938431003,
+    "lastUpdated": 1797370481335,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -13524,7 +13371,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -13544,11 +13391,6 @@
         "contributions": 6,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -13572,21 +13414,14 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/jsch/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jsch/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/jsch/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988804469,
+    "lastUpdated": 1797370481362,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -14072,7 +13907,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -14639,7 +14474,7 @@
     "extensionPathInRepo": "extensions/keycloak/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/keycloak/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/keycloak/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046677703,
     "license": {
@@ -15229,7 +15064,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -15337,7 +15172,7 @@
     "extensionPathInRepo": "extensions/kubernetes-cluster-service/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/kubernetes-cluster-service/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/kubernetes-cluster-service/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161487530,
     "license": {
@@ -15625,7 +15460,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-langchain4j": {
     "allCompanies": [
       {
-        "contributions": 21,
+        "contributions": 23,
         "contributors": 2,
         "name": "Unknown"
       }
@@ -15635,7 +15470,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 14,
+        "contributions": 16,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -15652,7 +15487,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-support/langchain4j/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988812054,
+    "lastUpdated": 1797370493527,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -15740,7 +15575,7 @@
     "extensionPathInRepo": "extensions/langchain4j-chat/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-chat/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-chat/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797133202935,
     "license": {
@@ -15782,7 +15617,7 @@
     "extensionPathInRepo": "extensions/langchain4j-embeddings/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-embeddings/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-embeddings/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248178786,
     "license": {
@@ -15836,7 +15671,7 @@
     "extensionPathInRepo": "extensions/langchain4j-embeddingstore/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-embeddingstore/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-embeddingstore/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797283918339,
     "license": {
@@ -15903,7 +15738,7 @@
     "extensionPathInRepo": "extensions/langchain4j-ingest/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-ingest/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/langchain4j-ingest/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797283924272,
     "license": {
@@ -16764,7 +16599,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -16908,7 +16743,7 @@
     "extensionPathInRepo": "extensions-jvm/lucene/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/lucene/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/lucene/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796988805294,
     "license": {
@@ -17215,7 +17050,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -17277,11 +17112,6 @@
         "contributions": 10,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -17299,13 +17129,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/management/",
@@ -17313,7 +17136,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/management/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988805701,
+    "lastUpdated": 1797370482025,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -17395,7 +17218,7 @@
     "extensionPathInRepo": "extensions/master/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/master/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/master/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797219653460,
     "license": {
@@ -17614,7 +17437,7 @@
     "extensionPathInRepo": "extensions/micrometer/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/micrometer/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/micrometer/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161483223,
     "license": {
@@ -17682,11 +17505,6 @@
         "contributions": 7,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -17704,13 +17522,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/microprofile-fault-tolerance/",
@@ -17718,7 +17529,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/microprofile-fault-tolerance/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796988805600,
+    "lastUpdated": 1797370482372,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -17738,8 +17549,8 @@
         "name": "Unknown"
       },
       {
-        "contributions": 2,
-        "contributors": 2,
+        "contributions": 1,
+        "contributors": 1,
         "name": "Red Hat & IBM"
       }
     ],
@@ -17765,13 +17576,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/microprofile-health/",
@@ -17779,7 +17583,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/microprofile-health/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797046666260,
+    "lastUpdated": 1797370482154,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -17797,11 +17601,6 @@
         "contributions": 6,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -17819,13 +17618,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/milo/",
@@ -17833,7 +17625,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/milo/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797046666493,
+    "lastUpdated": 1797370482047,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -18276,7 +18068,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -18468,7 +18260,7 @@
     "extensionPathInRepo": "extensions/mybatis/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mybatis/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/mybatis/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797219653770,
     "license": {
@@ -18564,7 +18356,7 @@
     "extensionPathInRepo": "extensions/netty/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/netty/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/netty/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111153988,
     "license": {
@@ -18973,7 +18765,7 @@
     "extensionPathInRepo": "extensions/observability-services/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/observability-services/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/observability-services/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046676518,
     "license": {
@@ -19485,7 +19277,7 @@
     "extensionPathInRepo": "extensions/openapi-java/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/openapi-java/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/openapi-java/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075069650,
     "license": {
@@ -19502,7 +19294,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-openapi-validator": {
     "allCompanies": [
       {
-        "contributions": 4,
+        "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
       },
@@ -19517,7 +19309,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 3,
+        "contributions": 4,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -19541,7 +19333,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/openapi-validator/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024770869,
+    "lastUpdated": 1797370504220,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -19593,7 +19385,7 @@
     "extensionPathInRepo": "extensions-jvm/opensearch/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/opensearch/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/opensearch/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796988810050,
     "license": {
@@ -19613,11 +19405,6 @@
         "contributions": 7,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -19635,13 +19422,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/openstack/",
@@ -19649,7 +19429,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/openstack/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024750957,
+    "lastUpdated": 1797370482575,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -19764,7 +19544,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/opentelemetry2/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797075077775,
+    "lastUpdated": 1797370494774,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -19798,7 +19578,7 @@
     "extensionPathInRepo": "extensions-jvm/optaplanner/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/optaplanner/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/optaplanner/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161483737,
     "license": {
@@ -19936,7 +19716,7 @@
     "extensionPathInRepo": "extensions/pdf/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pdf/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pdf/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305954090,
     "license": {
@@ -20038,7 +19818,7 @@
     "extensionPathInRepo": "extensions/pgevent/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pgevent/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pgevent/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797024751493,
     "license": {
@@ -20139,14 +19919,9 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-pqc": {
     "allCompanies": [
       {
-        "contributions": 10,
+        "contributions": 11,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -20154,7 +19929,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 6,
+        "contributions": 7,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -20170,13 +19945,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/pqc/",
@@ -20184,7 +19952,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pqc/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938444500,
+    "lastUpdated": 1797370495813,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -20314,7 +20082,7 @@
     "extensionPathInRepo": "extensions/pubnub/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pubnub/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/pubnub/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797334479660,
     "license": {
@@ -20538,11 +20306,6 @@
         "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -20560,13 +20323,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions-jvm/quickfix/",
@@ -20574,7 +20330,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/quickfix/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797046666582,
+    "lastUpdated": 1797370483248,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -20632,7 +20388,7 @@
     "extensionPathInRepo": "extensions/qute/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/qute/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/qute/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075069675,
     "license": {
@@ -20855,7 +20611,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -21192,7 +20948,7 @@
     "extensionPathInRepo": "extensions/rocketmq/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/rocketmq/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/rocketmq/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197561819,
     "license": {
@@ -21234,7 +20990,7 @@
     "extensionPathInRepo": "extensions/rss/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/rss/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/rss/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797075070065,
     "license": {
@@ -21305,7 +21061,7 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-salesforce": {
     "allCompanies": [
       {
-        "contributions": 10,
+        "contributions": 12,
         "contributors": 3,
         "name": "Unknown"
       }
@@ -21315,7 +21071,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 8,
+        "contributions": 10,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -21338,7 +21094,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/salesforce/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 240,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797075069953,
+    "lastUpdated": 1797370483758,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -21510,7 +21266,7 @@
     "extensionPathInRepo": "extensions-jvm/schematron/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/schematron/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/schematron/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161484041,
     "license": {
@@ -21606,7 +21362,7 @@
     "extensionPathInRepo": "extensions/servicenow/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/servicenow/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/servicenow/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797111155037,
     "license": {
@@ -21811,7 +21567,7 @@
     "extensionPathInRepo": "extensions/sjms2/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/sjms2/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/sjms2/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248174870,
     "license": {
@@ -21828,14 +21584,9 @@
   "https://github.com/apache/camel-quarkus,org.apache.camel.quarkus.camel-quarkus-slack": {
     "allCompanies": [
       {
-        "contributions": 7,
+        "contributions": 9,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -21843,7 +21594,7 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
-        "contributions": 5,
+        "contributions": 7,
         "login": "jamesnetherton",
         "name": "James Netherton",
         "url": "https://github.com/jamesnetherton"
@@ -21859,13 +21610,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/slack/",
@@ -21873,7 +21617,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/slack/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024751807,
+    "lastUpdated": 1797370483605,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -22087,7 +21831,7 @@
     "extensionPathInRepo": "extensions/snakeyaml/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/snakeyaml/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/snakeyaml/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197547075,
     "license": {
@@ -22129,7 +21873,7 @@
     "extensionPathInRepo": "extensions-jvm/snmp/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/snmp/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/snmp/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197547447,
     "license": {
@@ -22171,7 +21915,7 @@
     "extensionPathInRepo": "extensions/soap/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/soap/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/soap/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797197547721,
     "license": {
@@ -22454,7 +22198,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -22496,7 +22240,7 @@
     "extensionPathInRepo": "extensions/splunk-hec/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/splunk-hec/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/splunk-hec/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161484085,
     "license": {
@@ -23007,7 +22751,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -23117,11 +22861,6 @@
         "contributions": 6,
         "contributors": 3,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -23145,13 +22884,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions-jvm/stub/",
@@ -23159,7 +22891,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/stub/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1797024752358,
+    "lastUpdated": 1797370484234,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -24941,7 +24673,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -25610,7 +25342,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -26725,7 +26457,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -27394,7 +27126,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -28732,7 +28464,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -29401,7 +29133,7 @@
         "url": "https://github.com/mvanhorn"
       }
     ],
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305952289,
     "license": {
@@ -30124,7 +29856,7 @@
     "extensionPathInRepo": "extensions/swift/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/swift/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/swift/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1796988808579,
     "license": {
@@ -30208,7 +29940,7 @@
     "extensionPathInRepo": "extensions/tarfile/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tarfile/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tarfile/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797161484465,
     "license": {
@@ -30268,7 +30000,7 @@
     "extensionPathInRepo": "extensions/telegram/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/telegram/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/telegram/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046667282,
     "license": {
@@ -30330,7 +30062,7 @@
     "extensionPathInRepo": "extensions/telemetry-dev/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/telemetry-dev/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/telemetry-dev/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797219659133,
     "license": {
@@ -30617,7 +30349,7 @@
         "name": "Unknown"
       },
       {
-        "contributions": 2,
+        "contributions": 1,
         "contributors": 1,
         "name": "Red Hat & IBM"
       }
@@ -30634,7 +30366,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "gansheer",
         "name": "Gaëlle Fournier",
         "url": "https://github.com/gansheer"
@@ -30651,7 +30383,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tika/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796960341378,
+    "lastUpdated": 1797370485067,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -30733,7 +30465,7 @@
     "extensionPathInRepo": "extensions/tls-registry/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tls-registry/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/tls-registry/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248184029,
     "license": {
@@ -30974,7 +30706,7 @@
     "extensionPathInRepo": "extensions/velocity/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/velocity/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/velocity/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 240,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797046667396,
     "license": {
@@ -31016,7 +30748,7 @@
     "extensionPathInRepo": "extensions/vertx/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/vertx/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/vertx/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797248175282,
     "license": {
@@ -31226,7 +30958,7 @@
     "extensionPathInRepo": "extensions/weather/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/weather/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/weather/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797283909176,
     "license": {
@@ -31310,7 +31042,7 @@
     "extensionPathInRepo": "extensions-jvm/web3j/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/web3j/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/web3j/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797305955146,
     "license": {
@@ -31352,7 +31084,7 @@
     "extensionPathInRepo": "extensions-jvm/wordpress/",
     "extensionRootUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/wordpress/",
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions-jvm/wordpress/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 239,
+    "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
     "lastUpdated": 1797283909284,
     "license": {
@@ -32008,11 +31740,6 @@
         "contributions": 5,
         "contributors": 2,
         "name": "Unknown"
-      },
-      {
-        "contributions": 1,
-        "contributors": 1,
-        "name": "Red Hat & IBM"
       }
     ],
     "allSponsors": [
@@ -32030,13 +31757,6 @@
         "login": "JiriOndrusek",
         "name": "Jiří Ondrušek",
         "url": "https://github.com/JiriOndrusek"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "gansheer",
-        "name": "Gaëlle Fournier",
-        "url": "https://github.com/gansheer"
       }
     ],
     "extensionPathInRepo": "extensions/zendesk/",
@@ -32044,7 +31764,7 @@
     "extensionYamlUrl": "https://github.com/apache/camel-quarkus/blob/main/extensions/zendesk/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 244,
     "issuesUrl": "https://github.com/apache/camel-quarkus/issues",
-    "lastUpdated": 1796938434680,
+    "lastUpdated": 1797370485538,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -40805,8 +40525,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.debezium-quarkus-hibernate-cache": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -40831,7 +40551,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -40863,7 +40584,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -40900,18 +40621,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -40966,8 +40680,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-agroal": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -40992,7 +40706,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41024,7 +40739,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41061,18 +40776,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41087,8 +40795,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-db2": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41113,7 +40821,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41145,7 +40854,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41182,18 +40891,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41208,8 +40910,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-engine": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41234,7 +40936,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41266,7 +40969,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41303,18 +41006,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41329,8 +41025,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mariadb": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41355,7 +41051,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41387,7 +41084,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41424,18 +41121,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41450,8 +41140,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mongodb": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41476,7 +41166,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41508,7 +41199,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41545,18 +41236,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41571,8 +41255,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-mysql": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41597,7 +41281,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41629,7 +41314,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41666,18 +41351,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41692,8 +41370,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-oracle": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41718,7 +41396,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41750,7 +41429,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41787,18 +41466,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41813,8 +41485,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-postgres": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41839,7 +41511,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41871,7 +41544,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -41908,18 +41581,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -41934,8 +41600,8 @@
   "https://github.com/debezium/debezium-quarkus,io.debezium.quarkus.debezium-quarkus-sqlserver": {
     "allCompanies": [
       {
-        "contributions": 96,
-        "contributors": 5,
+        "contributions": 80,
+        "contributors": 4,
         "name": "Red Hat & IBM"
       },
       {
@@ -41960,7 +41626,8 @@
       }
     ],
     "allSponsors": [
-      "Red Hat & IBM"
+      "Red Hat & IBM",
+      "Unknown"
     ],
     "contributorsWithFullCompanyInfo": [
       {
@@ -41992,7 +41659,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 51,
         "login": "kmos",
         "name": "Giovanni Panice",
         "url": "https://github.com/kmos"
@@ -42029,18 +41696,11 @@
         "login": "StevenJDH",
         "name": "Steven Jenkins De Haro",
         "url": "https://github.com/StevenJDH"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "vsantonastaso",
-        "name": "Vincenzo Santonastaso",
-        "url": "https://github.com/vsantonastaso"
       }
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/debezium/debezium-quarkus/issues",
-    "lastUpdated": 1796960349413,
+    "lastUpdated": 1797370500068,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -50964,7 +50624,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-amazon-services/blob/main/quarkus-messaging-amazon-sqs/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 3,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-amazon-services/issues",
-    "lastUpdated": 1797024761344,
+    "lastUpdated": 1797370493256,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -51114,7 +50774,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-antora/blob/main/extensions/quarkiverse/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-antora/issues",
-    "lastUpdated": 1797075083031,
+    "lastUpdated": 1797370503148,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -51220,7 +50880,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-artemis/blob/main/core/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 8,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-artemis/issues",
-    "lastUpdated": 1797024743949,
+    "lastUpdated": 1797370476100,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -52589,7 +52249,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-bon-jova-rockstar/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 17,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-bon-jova-rockstar/issues",
-    "lastUpdated": 1797075074214,
+    "lastUpdated": 1797370490124,
     "license": null,
     "numMonthsForContributions": 6,
     "owner": "quarkiverse",
@@ -52707,12 +52367,23 @@
         "contributions": 11,
         "contributors": 1,
         "name": "Red Hat & IBM"
+      },
+      {
+        "contributions": 1,
+        "contributors": 1,
+        "name": "Unknown"
       }
     ],
     "allSponsors": [
       "Red Hat & IBM"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "contributions": 1,
+        "login": "Inf1mum",
+        "name": "Vadim Lazuk",
+        "url": "https://github.com/Inf1mum"
+      },
       {
         "company": "Red Hat & IBM",
         "contributions": 11,
@@ -52726,7 +52397,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-chappie/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 18,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-chappie/issues",
-    "lastUpdated": 1796938444164,
+    "lastUpdated": 1797370496472,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -53235,7 +52906,7 @@
         "url": "https://github.com/JinyuChen97"
       }
     ],
-    "issues": 58,
+    "issues": 57,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
     "lastUpdated": 1797334473402,
     "license": {
@@ -53309,7 +52980,7 @@
     "extensionPathInRepo": "extensions/jaxb-plugins/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-cxf/blob/main/extensions/jaxb-plugins/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-cxf/blob/main/extensions/jaxb-plugins/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 58,
+    "issues": 57,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
     "lastUpdated": 1797046677307,
     "license": {
@@ -53420,7 +53091,7 @@
         "url": "https://github.com/JinyuChen97"
       }
     ],
-    "issues": 58,
+    "issues": 57,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
     "lastUpdated": 1797334473402,
     "license": {
@@ -53570,7 +53241,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-cxf/blob/main/extensions/rt-management/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
-    "lastUpdated": 1796938442447,
+    "lastUpdated": 1797370493970,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54061,7 +53732,7 @@
     "extensionPathInRepo": "extensions/woodstox/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-cxf/blob/main/extensions/woodstox/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-cxf/blob/main/extensions/woodstox/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 58,
+    "issues": 57,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-cxf/issues",
     "lastUpdated": 1797283911279,
     "license": {
@@ -54168,7 +53839,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-dapr/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 5,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-dapr/issues",
-    "lastUpdated": 1796988800467,
+    "lastUpdated": 1797370476137,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54225,7 +53896,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-datafaker/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-datafaker/issues",
-    "lastUpdated": 1797024770616,
+    "lastUpdated": 1797370502726,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54391,7 +54062,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-desktop/blob/main/swt/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-desktop/issues",
-    "lastUpdated": 1797024772174,
+    "lastUpdated": 1797370504978,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -54525,7 +54196,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-doma/blob/master/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-doma/issues",
-    "lastUpdated": 1797024741653,
+    "lastUpdated": 1797370473831,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -55327,7 +54998,14 @@
     "contributorsWithFullCompanyInfo": [
       {
         "company": "Red Hat & IBM",
-        "contributions": 13,
+        "contributions": 6,
+        "login": "mathecruz",
+        "name": "Matheus Cruz",
+        "url": "https://github.com/mathecruz"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 12,
         "login": "ricardozanini",
         "name": "Ricardo Zanini",
         "url": "https://github.com/ricardozanini"
@@ -55338,13 +55016,6 @@
         "login": "fjtirado",
         "name": "Francisco Javier Tirado Sarti",
         "url": "https://github.com/fjtirado"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 5,
-        "login": "mathecruz",
-        "name": "Matheus Cruz",
-        "url": "https://github.com/mathecruz"
       },
       {
         "company": "Red Hat & IBM",
@@ -55359,7 +55030,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/durable-kubernetes/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 58,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
-    "lastUpdated": 1796960347439,
+    "lastUpdated": 1797370499184,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -55952,7 +55623,7 @@
         "url": "https://github.com/phillip-kruger"
       }
     ],
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797024767602,
     "license": {
@@ -56003,7 +55674,7 @@
     "extensionPathInRepo": "oidc/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/oidc/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-flow/blob/main/oidc/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797197563236,
     "license": {
@@ -56261,7 +55932,7 @@
         "url": "https://github.com/phillip-kruger"
       }
     ],
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797024767602,
     "license": {
@@ -56449,7 +56120,7 @@
         "url": "https://github.com/phillip-kruger"
       }
     ],
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797024767602,
     "license": {
@@ -56637,7 +56308,7 @@
         "url": "https://github.com/phillip-kruger"
       }
     ],
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797024767602,
     "license": {
@@ -56894,7 +56565,7 @@
         "url": "https://github.com/phillip-kruger"
       }
     ],
-    "issues": 56,
+    "issues": 59,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-flow/issues",
     "lastUpdated": 1797024767602,
     "license": {
@@ -56916,7 +56587,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-fluentjdbc/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-fluentjdbc/issues",
-    "lastUpdated": 1797024761991,
+    "lastUpdated": 1797370494002,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -57081,7 +56752,7 @@
   "https://github.com/quarkiverse/quarkus-github-action,io.quarkiverse.githubaction.quarkus-github-action": {
     "allCompanies": [
       {
-        "contributions": 14,
+        "contributions": 11,
         "contributors": 2,
         "name": "Red Hat & IBM"
       }
@@ -57099,7 +56770,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 13,
+        "contributions": 10,
         "login": "gsmet",
         "name": "Guillaume Smet",
         "url": "https://github.com/gsmet"
@@ -57110,7 +56781,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-github-action/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 4,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-github-action/issues",
-    "lastUpdated": 1796938437077,
+    "lastUpdated": 1797370488083,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -57776,7 +57447,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-google-cloud-services/blob/main/firestore/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 16,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-google-cloud-services/issues",
-    "lastUpdated": 1797024754698,
+    "lastUpdated": 1797370486161,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -58618,7 +58289,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-http-problem/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-http-problem/issues",
-    "lastUpdated": 1796938448475,
+    "lastUpdated": 1797370502170,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -59083,7 +58754,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-jdbc-generic/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-jdbc-generic/issues",
-    "lastUpdated": 1797024772403,
+    "lastUpdated": 1797370505027,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -59702,7 +59373,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-jnosql/blob/master/core/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-jnosql/issues",
-    "lastUpdated": 1796938443803,
+    "lastUpdated": 1797370495347,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -60007,7 +59678,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-jnosql/blob/master/hazelcast/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-jnosql/issues",
-    "lastUpdated": 1796938443327,
+    "lastUpdated": 1797370495765,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -67446,7 +67117,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -68003,7 +67674,7 @@
     "extensionPathInRepo": "context-compaction/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-langchain4j/blob/main/context-compaction/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-langchain4j/blob/main/context-compaction/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797283926162,
     "license": {
@@ -69198,7 +68869,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -72740,7 +72411,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -73776,7 +73447,7 @@
   "https://github.com/quarkiverse/quarkus-langchain4j,io.quarkiverse.langchain4j.quarkus-langchain4j-mcp": {
     "allCompanies": [
       {
-        "contributions": 25,
+        "contributions": 26,
         "contributors": 4,
         "name": "Red Hat & IBM"
       },
@@ -73796,6 +73467,13 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "company": "Red Hat & IBM",
+        "contributions": 20,
+        "login": "jmartisk",
+        "name": "Jan Martiska",
+        "url": "https://github.com/jmartisk"
+      },
+      {
         "company": "Act | BMW",
         "contributions": 2,
         "login": "omatheusmesmo",
@@ -73808,13 +73486,6 @@
         "login": "geoand",
         "name": "Georgios Andrianakis",
         "url": "https://github.com/geoand"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 19,
-        "login": "jmartisk",
-        "name": "Jan Martiska",
-        "url": "https://github.com/jmartisk"
       },
       {
         "company": "Red Hat & IBM",
@@ -73848,7 +73519,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-langchain4j/blob/main/mcp/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 176,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
-    "lastUpdated": 1797024761783,
+    "lastUpdated": 1797370493441,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -74352,7 +74023,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -75364,7 +75035,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -77894,7 +77565,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -79918,7 +79589,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -83460,7 +83131,7 @@
         "url": "https://github.com/mdproctor"
       }
     ],
-    "issues": 174,
+    "issues": 178,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-langchain4j/issues",
     "lastUpdated": 1797046674381,
     "license": {
@@ -88160,7 +87831,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-logging-json/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 5,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-logging-json/issues",
-    "lastUpdated": 1796988800117,
+    "lastUpdated": 1797370475966,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -88321,9 +87992,14 @@
   "https://github.com/quarkiverse/quarkus-logging-splunk,io.quarkiverse.logging.splunk.quarkus-logging-splunk": {
     "allCompanies": [
       {
-        "contributions": 5,
+        "contributions": 4,
         "contributors": 2,
         "name": "Amadeus IT Group"
+      },
+      {
+        "contributions": 1,
+        "contributors": 1,
+        "name": "Red Hat & IBM"
       },
       {
         "contributions": 1,
@@ -88336,8 +88012,15 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "company": "Red Hat & IBM",
+        "contributions": 1,
+        "login": "gastaldi",
+        "name": "George Gastaldi",
+        "url": "https://github.com/gastaldi"
+      },
+      {
         "company": "Amadeus IT Group",
-        "contributions": 4,
+        "contributions": 3,
         "login": "rquinio1A",
         "name": "Romain Quinio",
         "url": "https://github.com/rquinio1A"
@@ -88361,7 +88044,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-logging-splunk/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 10,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-logging-splunk/issues",
-    "lastUpdated": 1796960337353,
+    "lastUpdated": 1797370474886,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -88525,7 +88208,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-mapstruct/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mapstruct/issues",
-    "lastUpdated": 1796938446058,
+    "lastUpdated": 1797370498577,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -88598,7 +88281,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-maven-resolver/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-maven-resolver/issues",
-    "lastUpdated": 1796988798295,
+    "lastUpdated": 1797370474228,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -88633,7 +88316,7 @@
     "extensionPathInRepo": "cli-adapter/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-mcp-server/blob/main/cli-adapter/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-mcp-server/blob/main/cli-adapter/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 11,
+    "issues": 9,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mcp-server/issues",
     "lastUpdated": 1797161491070,
     "license": {
@@ -88656,12 +88339,12 @@
   "https://github.com/quarkiverse/quarkus-mcp-server,io.quarkiverse.mcp.quarkus-mcp-server-core": {
     "allCompanies": [
       {
-        "contributions": 74,
+        "contributions": 72,
         "contributors": 7,
         "name": "Red Hat & IBM"
       },
       {
-        "contributions": 8,
+        "contributions": 10,
         "contributors": 6,
         "name": "Unknown"
       },
@@ -88686,8 +88369,14 @@
     ],
     "contributorsWithFullCompanyInfo": [
       {
+        "contributions": 4,
+        "login": "ravismash",
+        "name": "ravismash",
+        "url": "https://github.com/ravismash"
+      },
+      {
         "company": "Red Hat & IBM",
-        "contributions": 66,
+        "contributions": 64,
         "login": "mkouba",
         "name": "Martin Kouba",
         "url": "https://github.com/mkouba"
@@ -88710,12 +88399,6 @@
         "login": "fedinskiy",
         "name": "fedinskiy",
         "url": "https://github.com/fedinskiy"
-      },
-      {
-        "contributions": 2,
-        "login": "ravismash",
-        "name": "ravismash",
-        "url": "https://github.com/ravismash"
       },
       {
         "contributions": 2,
@@ -88795,9 +88478,9 @@
     "extensionPathInRepo": "core/",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-mcp-server/blob/main/core/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-mcp-server/blob/main/core/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 11,
+    "issues": 9,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mcp-server/issues",
-    "lastUpdated": 1797046678924,
+    "lastUpdated": 1797370498460,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -89080,7 +88763,7 @@
         "url": "https://github.com/SaSteffen"
       }
     ],
-    "issues": 11,
+    "issues": 9,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mcp-server/issues",
     "lastUpdated": 1797075079915,
     "license": {
@@ -89146,7 +88829,7 @@
   "https://github.com/quarkiverse/quarkus-mcp-server,io.quarkiverse.mcp.quarkus-mcp-server-schema-validator": {
     "allCompanies": [
       {
-        "contributions": 8,
+        "contributions": 7,
         "contributors": 3,
         "name": "Red Hat & IBM"
       },
@@ -89168,7 +88851,7 @@
     "contributorsWithFullCompanyInfo": [
       {
         "company": "Red Hat & IBM",
-        "contributions": 5,
+        "contributions": 4,
         "login": "mkouba",
         "name": "Martin Kouba",
         "url": "https://github.com/mkouba"
@@ -89212,7 +88895,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-mcp-server/blob/main/schema-validator/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 11,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mcp-server/issues",
-    "lastUpdated": 1796938447878,
+    "lastUpdated": 1797370501009,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -89658,7 +89341,7 @@
         "url": "https://github.com/SaSteffen"
       }
     ],
-    "issues": 11,
+    "issues": 9,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-mcp-server/issues",
     "lastUpdated": 1797075079915,
     "license": {
@@ -90772,7 +90455,7 @@
     ],
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-microprofile/issues",
-    "lastUpdated": 1797075063840,
+    "lastUpdated": 1797370475807,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -90959,7 +90642,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -90993,7 +90676,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91027,7 +90710,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91061,7 +90744,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91095,7 +90778,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91129,7 +90812,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91163,7 +90846,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91197,7 +90880,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91231,7 +90914,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91265,7 +90948,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91299,7 +90982,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-modulith/issues",
-    "lastUpdated": 1797024772699,
+    "lastUpdated": 1797370506135,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -91876,7 +91559,7 @@
     ],
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-network-faults/issues",
-    "lastUpdated": 1796938452282,
+    "lastUpdated": 1797370505656,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -92005,7 +91688,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-network-faults/blob/main/extensions/fault-tolerance/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-network-faults/issues",
-    "lastUpdated": 1796988818208,
+    "lastUpdated": 1797370505689,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -92528,7 +92211,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-network-faults/blob/main/extensions/rest-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-network-faults/issues",
-    "lastUpdated": 1796988818223,
+    "lastUpdated": 1797370505015,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -92744,7 +92427,7 @@
     "extensionPathInRepo": "",
     "extensionRootUrl": "https://github.com/quarkiverse/quarkus-omnifaces/blob/main/",
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-omnifaces/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 2,
+    "issues": 1,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-omnifaces/issues",
     "lastUpdated": 1797197539876,
     "license": {
@@ -94274,7 +93957,7 @@
     ],
     "issues": 7,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-qute-web/issues",
-    "lastUpdated": 1796960342212,
+    "lastUpdated": 1797370489023,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -94421,7 +94104,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-reactive-messaging-http/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-reactive-messaging-http/issues",
-    "lastUpdated": 1796938421884,
+    "lastUpdated": 1797370475465,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -99124,7 +98807,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-shim/blob/main/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-shim/issues",
-    "lastUpdated": 1797024769102,
+    "lastUpdated": 1797370501542,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -99501,7 +99184,7 @@
     "extensionYamlUrl": "https://github.com/quarkiverse/quarkus-temporal/blob/main/extension/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkiverse/quarkus-temporal/issues",
-    "lastUpdated": 1797046675486,
+    "lastUpdated": 1797370492029,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -109303,7 +108986,7 @@
     "extensionPathInRepo": "extensions/assistant/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/assistant/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/assistant/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 8,
+    "issues": 9,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+assistant",
     "lastUpdated": 1797219659890,
     "license": {
@@ -121830,7 +121513,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 62,
+    "issues": 61,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fcontainer-image",
     "lastUpdated": 1797248162689,
     "license": {
@@ -132736,8 +132419,8 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-devservices": {
     "allCompanies": [
       {
-        "contributions": 18,
-        "contributors": 10,
+        "contributions": 19,
+        "contributors": 9,
         "name": "Red Hat & IBM"
       },
       {
@@ -132751,7 +132434,7 @@
         "name": "PID 1"
       },
       {
-        "contributions": 3,
+        "contributions": 2,
         "contributors": 1,
         "name": "TechuniqueIIT Solutions"
       },
@@ -132765,6 +132448,13 @@
       "Red Hat & IBM"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 4,
+        "login": "radcortez",
+        "name": "Roberto Cortez",
+        "url": "https://github.com/radcortez"
+      },
       {
         "company": "PID 1",
         "contributions": 3,
@@ -132813,15 +132503,8 @@
         "url": "https://github.com/payallenka"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 2,
-        "login": "radcortez",
-        "name": "Roberto Cortez",
-        "url": "https://github.com/radcortez"
-      },
-      {
         "company": "TechuniqueIIT Solutions",
-        "contributions": 3,
+        "contributions": 2,
         "login": "MdTanwer",
         "name": "Md Tanwir",
         "url": "https://github.com/MdTanwer"
@@ -132866,13 +132549,6 @@
         "login": "ozangunalp",
         "name": "Ozan Gunalp",
         "url": "https://github.com/ozangunalp"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "stalep",
-        "name": "Ståle Pedersen",
-        "url": "https://github.com/stalep"
       }
     ],
     "extensionPathInRepo": "extensions/devservices/",
@@ -132880,7 +132556,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/devservices/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 84,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+devservices",
-    "lastUpdated": 1796960345406,
+    "lastUpdated": 1797370498406,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -133241,7 +132917,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elasticsearch-rest-client-common/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 12,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Felasticsearch",
-    "lastUpdated": 1796938414570,
+    "lastUpdated": 1797370467222,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -135097,7 +134773,7 @@
     "extensionPathInRepo": "extensions/elytron-security-common/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-common/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-common/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 99,
+    "issues": 98,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsecurity",
     "lastUpdated": 1797161474247,
     "license": {
@@ -135148,7 +134824,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-jdbc/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 99,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsecurity",
-    "lastUpdated": 1796988794203,
+    "lastUpdated": 1797370467190,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -135205,7 +134881,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-ldap/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 98,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsecurity",
-    "lastUpdated": 1797024736288,
+    "lastUpdated": 1797370467216,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -135332,7 +135008,7 @@
     "extensionPathInRepo": "extensions/elytron-security-properties-file/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-properties-file/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/elytron-security-properties-file/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 99,
+    "issues": 98,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsecurity",
     "lastUpdated": 1797111139161,
     "license": {
@@ -137247,7 +136923,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/flyway-mysql/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+flyway-mysql",
-    "lastUpdated": 1796960343154,
+    "lastUpdated": 1797370491428,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -146225,7 +145901,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hal/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 1,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+hal",
-    "lastUpdated": 1796938423393,
+    "lastUpdated": 1797370476712,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -146558,7 +146234,7 @@
     "extensionPathInRepo": "extensions/hibernate-orm/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-orm/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-orm/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 84,
+    "issues": 82,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-orm",
     "lastUpdated": 1797024737890,
     "license": {
@@ -148264,7 +147940,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 84,
+    "issues": 82,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-orm",
     "lastUpdated": 1797248162689,
     "license": {
@@ -153370,7 +153046,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 84,
+    "issues": 82,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-orm",
     "lastUpdated": 1797248162689,
     "license": {
@@ -155076,7 +154752,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 84,
+    "issues": 82,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-orm",
     "lastUpdated": 1797248162689,
     "license": {
@@ -162060,7 +161736,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 35,
+    "issues": 34,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-reactive",
     "lastUpdated": 1797248162689,
     "license": {
@@ -167526,7 +167202,7 @@
     "extensionPathInRepo": "extensions/hibernate-validator/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-validator/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/hibernate-validator/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 13,
+    "issues": 14,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fhibernate-validator",
     "lastUpdated": 1797197534663,
     "license": {
@@ -167703,7 +167379,7 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-infinispan-client": {
     "allCompanies": [
       {
-        "contributions": 9,
+        "contributions": 10,
         "contributors": 5,
         "name": "Red Hat & IBM"
       },
@@ -167722,6 +167398,13 @@
       "Red Hat & IBM"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 2,
+        "login": "radcortez",
+        "name": "Roberto Cortez",
+        "url": "https://github.com/radcortez"
+      },
       {
         "company": "PID 1",
         "contributions": 3,
@@ -167751,13 +167434,6 @@
         "url": "https://github.com/gsmet"
       },
       {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "radcortez",
-        "name": "Roberto Cortez",
-        "url": "https://github.com/radcortez"
-      },
-      {
         "company": "TechuniqueIIT Solutions",
         "contributions": 1,
         "login": "MdTanwer",
@@ -167777,7 +167453,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/infinispan-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 15,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Finfinispan",
-    "lastUpdated": 1796988795154,
+    "lastUpdated": 1797370468540,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -188561,7 +188237,7 @@
     "extensionPathInRepo": "extensions/jsonb/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jsonb/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jsonb/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 16,
+    "issues": 15,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+jsonb",
     "lastUpdated": 1797248164150,
     "license": {
@@ -188600,7 +188276,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/jsonp/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 2,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+jsonp",
-    "lastUpdated": 1796988795604,
+    "lastUpdated": 1797370468947,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -188808,7 +188484,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/kafka-streams/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 12,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fkafka-streams",
-    "lastUpdated": 1797024737256,
+    "lastUpdated": 1797370468942,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -192351,7 +192027,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/keycloak-admin-rest-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 15,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fkeycloak",
-    "lastUpdated": 1796938438745,
+    "lastUpdated": 1797370489621,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -194250,7 +193926,7 @@
     "extensionPathInRepo": "extensions/kotlin/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/kotlin/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/kotlin/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 100,
+    "issues": 101,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fkotlin",
     "lastUpdated": 1797283895117,
     "license": {
@@ -195967,8 +195643,8 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-kubernetes-client": {
     "allCompanies": [
       {
-        "contributions": 8,
-        "contributors": 6,
+        "contributions": 7,
+        "contributors": 5,
         "name": "Red Hat & IBM"
       },
       {
@@ -196034,13 +195710,6 @@
         "login": "holly-cummins",
         "name": "Holly Cummins",
         "url": "https://github.com/holly-cummins"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "xstefank",
-        "name": "Martin Stefanko",
-        "url": "https://github.com/xstefank"
       }
     ],
     "extensionPathInRepo": "extensions/kubernetes-client/",
@@ -196048,7 +195717,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/kubernetes-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 159,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fkubernetes",
-    "lastUpdated": 1796988796424,
+    "lastUpdated": 1797370469340,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -197865,7 +197534,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/kubernetes-service-binding/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 4,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+kubernetes-service-binding",
-    "lastUpdated": 1796938416473,
+    "lastUpdated": 1797370469180,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -201392,7 +201061,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/logging-gelf/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 33,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Flogging",
-    "lastUpdated": 1796938416632,
+    "lastUpdated": 1797370470006,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -201544,18 +201213,24 @@
       {
         "contributions": 2,
         "contributors": 1,
-        "name": "PID 1"
+        "name": "Unknown"
       },
       {
-        "contributions": 1,
+        "contributions": 2,
         "contributors": 1,
-        "name": "Unknown"
+        "name": "PID 1"
       }
     ],
     "allSponsors": [
       "Red Hat & IBM"
     ],
     "contributorsWithFullCompanyInfo": [
+      {
+        "contributions": 2,
+        "login": "SebTardif",
+        "name": "Sebastien Tardif",
+        "url": "https://github.com/SebTardif"
+      },
       {
         "company": "PID 1",
         "contributions": 2,
@@ -201569,12 +201244,6 @@
         "login": "jponge",
         "name": "Julien Ponge",
         "url": "https://github.com/jponge"
-      },
-      {
-        "contributions": 1,
-        "login": "SebTardif",
-        "name": "Sebastien Tardif",
-        "url": "https://github.com/SebTardif"
       },
       {
         "company": "Red Hat & IBM",
@@ -201617,7 +201286,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/mailer/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 0,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fmailer",
-    "lastUpdated": 1796938416980,
+    "lastUpdated": 1797370470493,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -201732,7 +201401,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-reactive-messaging/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 69,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+messaging",
-    "lastUpdated": 1797024740374,
+    "lastUpdated": 1797370472424,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -215056,12 +214725,12 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-oidc": {
     "allCompanies": [
       {
-        "contributions": 30,
+        "contributions": 31,
         "contributors": 7,
         "name": "Unknown"
       },
       {
-        "contributions": 26,
+        "contributions": 28,
         "contributors": 9,
         "name": "Red Hat & IBM"
       },
@@ -215069,11 +214738,6 @@
         "contributions": 2,
         "contributors": 1,
         "name": "PID 1"
-      },
-      {
-        "contributions": 2,
-        "contributors": 1,
-        "name": "Lunatech"
       },
       {
         "contributions": 1,
@@ -215088,10 +214752,16 @@
     "contributorsWithFullCompanyInfo": [
       {
         "company": "Red Hat & IBM",
-        "contributions": 13,
+        "contributions": 15,
         "login": "sberyozkin",
         "name": "Sergey Beryozkin",
         "url": "https://github.com/sberyozkin"
+      },
+      {
+        "contributions": 25,
+        "login": "michalvavrik",
+        "name": "Michal Vavřík",
+        "url": "https://github.com/michalvavrik"
       },
       {
         "company": "Red Hat & IBM",
@@ -215112,12 +214782,6 @@
         "login": "jnbdz",
         "name": "Jean-Nicolas Boulay Desjardins",
         "url": "https://github.com/jnbdz"
-      },
-      {
-        "contributions": 24,
-        "login": "michalvavrik",
-        "name": "Michal Vavřík",
-        "url": "https://github.com/michalvavrik"
       },
       {
         "contributions": 1,
@@ -215204,21 +214868,14 @@
         "login": "gsmet",
         "name": "Guillaume Smet",
         "url": "https://github.com/gsmet"
-      },
-      {
-        "company": "Lunatech",
-        "contributions": 2,
-        "login": "wjglerum",
-        "name": "Willem Jan Glerum",
-        "url": "https://github.com/wjglerum"
       }
     ],
     "extensionPathInRepo": "extensions/oidc/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 59,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Foidc",
-    "lastUpdated": 1796938418026,
+    "lastUpdated": 1797370471384,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -215369,7 +215026,7 @@
     "extensionPathInRepo": "extensions/oidc-client-filter/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-client-filter/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-client-filter/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 59,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Foidc",
     "lastUpdated": 1797248164661,
     "license": {
@@ -215569,7 +215226,7 @@
     "extensionPathInRepo": "extensions/oidc-client-registration/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-client-registration/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-client-registration/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 59,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Foidc",
     "lastUpdated": 1797111163319,
     "license": {
@@ -215669,7 +215326,7 @@
     "extensionPathInRepo": "extensions/oidc-common/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-common/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-common/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 59,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Foidc",
     "lastUpdated": 1797334470454,
     "license": {
@@ -215795,7 +215452,7 @@
     "extensionPathInRepo": "extensions/oidc-redis-token-state-manager/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-redis-token-state-manager/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/oidc-redis-token-state-manager/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 59,
+    "issues": 58,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Foidc",
     "lastUpdated": 1797248181242,
     "license": {
@@ -219407,7 +219064,7 @@
   "https://github.com/quarkusio/quarkus,io.quarkus.quarkus-opentelemetry": {
     "allCompanies": [
       {
-        "contributions": 53,
+        "contributions": 54,
         "contributors": 17,
         "name": "Red Hat & IBM"
       },
@@ -219417,14 +219074,9 @@
         "name": "PID 1"
       },
       {
-        "contributions": 4,
-        "contributors": 4,
+        "contributions": 5,
+        "contributors": 5,
         "name": "Unknown"
-      },
-      {
-        "contributions": 2,
-        "contributors": 1,
-        "name": "True Wealth"
       },
       {
         "contributions": 1,
@@ -219435,6 +219087,11 @@
         "contributions": 1,
         "contributors": 1,
         "name": "Cognizant"
+      },
+      {
+        "contributions": 1,
+        "contributors": 1,
+        "name": "True Wealth"
       }
     ],
     "allSponsors": [
@@ -219443,10 +219100,23 @@
     "contributorsWithFullCompanyInfo": [
       {
         "company": "Red Hat & IBM",
-        "contributions": 20,
+        "contributions": 2,
+        "login": "jponge",
+        "name": "Julien Ponge",
+        "url": "https://github.com/jponge"
+      },
+      {
+        "company": "Red Hat & IBM",
+        "contributions": 21,
         "login": "brunobat",
         "name": "Bruno Baptista",
         "url": "https://github.com/brunobat"
+      },
+      {
+        "contributions": 1,
+        "login": "michalvavrik",
+        "name": "Michal Vavřík",
+        "url": "https://github.com/michalvavrik"
       },
       {
         "contributions": 1,
@@ -219463,7 +219133,7 @@
       },
       {
         "company": "Red Hat & IBM",
-        "contributions": 2,
+        "contributions": 1,
         "login": "cescoffier",
         "name": "Clement Escoffier",
         "url": "https://github.com/cescoffier"
@@ -219488,13 +219158,6 @@
         "login": "radcortez",
         "name": "Roberto Cortez",
         "url": "https://github.com/radcortez"
-      },
-      {
-        "company": "Red Hat & IBM",
-        "contributions": 1,
-        "login": "jponge",
-        "name": "Julien Ponge",
-        "url": "https://github.com/jponge"
       },
       {
         "contributions": 1,
@@ -219594,7 +219257,7 @@
       },
       {
         "company": "True Wealth",
-        "contributions": 2,
+        "contributions": 1,
         "login": "reaver585",
         "name": "Teymur Babayev",
         "url": "https://github.com/reaver585"
@@ -219618,7 +219281,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/opentelemetry/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 57,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Ftracing",
-    "lastUpdated": 1796988796752,
+    "lastUpdated": 1797370470821,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -219994,7 +219657,7 @@
     "extensionPathInRepo": "extensions/reactive-datasource/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/reactive-datasource/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/reactive-datasource/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 17,
+    "issues": 16,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+reactive-datasource",
     "lastUpdated": 1797111141176,
     "license": {
@@ -220392,7 +220055,7 @@
     "extensionPathInRepo": "extensions/reactive-pg-client/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/reactive-pg-client/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/reactive-pg-client/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 16,
+    "issues": 15,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Freactive-sql-clients",
     "lastUpdated": 1797161476160,
     "license": {
@@ -220615,7 +220278,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/redis-cache/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 18,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue++in%3Abody+in%3Atitle+redis-cache",
-    "lastUpdated": 1797024755495,
+    "lastUpdated": 1797370486469,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -224162,7 +223825,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 52,
+    "issues": 53,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Frest-client,area%2Frest-client",
     "lastUpdated": 1797248162689,
     "license": {
@@ -236068,7 +235731,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 109,
+    "issues": 105,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fmutiny,area%2Fsmallrye",
     "lastUpdated": 1797248162689,
     "license": {
@@ -302374,7 +302037,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 49,
+    "issues": 47,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fqute",
     "lastUpdated": 1797248162689,
     "license": {
@@ -304074,7 +303737,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 92,
+    "issues": 91,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Frest",
     "lastUpdated": 1797248162689,
     "license": {
@@ -328834,7 +328497,7 @@
     "extensionPathInRepo": "extensions/smallrye-graphql/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-graphql/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-graphql/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 111,
+    "issues": 107,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fgraphql,area%2Fsmallrye",
     "lastUpdated": 1797111142630,
     "license": {
@@ -330878,7 +330541,7 @@
     "extensionPathInRepo": "extensions/smallrye-openapi/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-openapi/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-openapi/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 111,
+    "issues": 107,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fopenapi,area%2Fsmallrye",
     "lastUpdated": 1797219649044,
     "license": {
@@ -332689,7 +332352,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-reactive-messaging/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 114,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fmessaging,area%2Fsmallrye",
-    "lastUpdated": 1797024740374,
+    "lastUpdated": 1797370472424,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
@@ -333026,7 +332689,7 @@
     "extensionPathInRepo": "extensions/smallrye-reactive-messaging-pulsar/",
     "extensionRootUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-reactive-messaging-pulsar/",
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/smallrye-reactive-messaging-pulsar/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
-    "issues": 117,
+    "issues": 113,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fmessaging,area%2Fsmallrye",
     "lastUpdated": 1797219656597,
     "license": {
@@ -334796,7 +334459,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 108,
+    "issues": 104,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsmallrye",
     "lastUpdated": 1797248162689,
     "license": {
@@ -336496,7 +336159,7 @@
         "url": "https://github.com/JureGrom"
       }
     ],
-    "issues": 108,
+    "issues": 104,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fsmallrye",
     "lastUpdated": 1797248162689,
     "license": {
@@ -337230,7 +336893,7 @@
     "extensionYamlUrl": "https://github.com/quarkusio/quarkus/blob/main/extensions/spring-tx/runtime/src/main/resources/META-INF/quarkus-extension.yaml",
     "issues": 32,
     "issuesUrl": "https://github.com/quarkusio/quarkus/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fspring",
-    "lastUpdated": 1797075081571,
+    "lastUpdated": 1797370501013,
     "license": {
       "name": "Apache License 2.0",
       "spdxId": "Apache-2.0",
