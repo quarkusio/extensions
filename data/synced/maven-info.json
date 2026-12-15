@@ -103,7 +103,7 @@
     "earliestVersion": "2.4.1",
     "extension": "",
     "groupId": "com.github.mcollovati",
-    "since": 1701272629000,
+    "since": 1701272629965,
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
     "timestamp": 1795443067000,
@@ -623,12 +623,6 @@
     "earliestVersion": "3.20.0",
     "extension": "",
     "groupId": "io.quarkiverse.amazonservices",
-    "relocation": {
-      "artifactId": "quarkus-amazon-costexplorer",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "quarkus-amazon-ce has been relocated to quarkus-amazon-costexplorer. Please update your pom.xml.",
-      "version": "${project.version}"
-    },
     "since": 1782772250000,
     "sinceMonth": 1780293600000,
     "sinceYear": 1767247200000,
@@ -802,7 +796,7 @@
     "sinceMonth": 1730440800000,
     "sinceYear": 1704088800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-elasticloadbalancing/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-elasticloadbalancing/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-elasticloadbalancingv2::jar:4.0.0": {
@@ -2794,7 +2788,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.googlecloudservices/quarkus-google-cloud-vertex-ai/2.25.1/jar",
     "version": "2.25.1"
   },
-  "io.quarkiverse.groovy:quarkus-groovy-hibernate-orm-panache::jar:4.0.1": {
+  "io.quarkiverse.groovy:quarkus-groovy-hibernate-orm-panache::jar:4.0.2": {
     "artifactId": "quarkus-groovy-hibernate-orm-panache",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -2803,11 +2797,10 @@
     "since": 1683291841000,
     "sinceMonth": 1682920800000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796045653000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-hibernate-orm-panache/4.0.1/jar",
-    "version": "4.0.1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-hibernate-orm-panache/4.0.2/jar",
+    "version": "4.0.2"
   },
-  "io.quarkiverse.groovy:quarkus-groovy-hibernate-reactive-panache::jar:4.0.1": {
+  "io.quarkiverse.groovy:quarkus-groovy-hibernate-reactive-panache::jar:4.0.2": {
     "artifactId": "quarkus-groovy-hibernate-reactive-panache",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -2816,11 +2809,10 @@
     "since": 1683291844000,
     "sinceMonth": 1682920800000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796045653000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-hibernate-reactive-panache/4.0.1/jar",
-    "version": "4.0.1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-hibernate-reactive-panache/4.0.2/jar",
+    "version": "4.0.2"
   },
-  "io.quarkiverse.groovy:quarkus-groovy-jaxb::jar:4.0.1": {
+  "io.quarkiverse.groovy:quarkus-groovy-jaxb::jar:4.0.2": {
     "artifactId": "quarkus-groovy-jaxb",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -2829,11 +2821,10 @@
     "since": 1683291836000,
     "sinceMonth": 1682920800000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796045653000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-jaxb/4.0.1/jar",
-    "version": "4.0.1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-jaxb/4.0.2/jar",
+    "version": "4.0.2"
   },
-  "io.quarkiverse.groovy:quarkus-groovy-junit5::jar:4.0.1": {
+  "io.quarkiverse.groovy:quarkus-groovy-junit5::jar:4.0.2": {
     "artifactId": "quarkus-groovy-junit5",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -2842,22 +2833,16 @@
     "since": 1683291842000,
     "sinceMonth": 1682920800000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796045653000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-junit5/4.0.1/jar",
-    "version": "4.0.1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy-junit5/4.0.2/jar",
+    "version": "4.0.2"
   },
-  "io.quarkiverse.groovy:quarkus-groovy::jar:4.0.1": {
+  "io.quarkiverse.groovy:quarkus-groovy::jar:4.0.2": {
     "artifactId": "quarkus-groovy",
     "classifier": "jar",
-    "earliestVersion": "3.0.0",
     "extension": "",
     "groupId": "io.quarkiverse.groovy",
-    "since": 1683291834000,
-    "sinceMonth": 1682920800000,
-    "sinceYear": 1672552800000,
-    "timestamp": 1796045653000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy/4.0.1/jar",
-    "version": "4.0.1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy/4.0.2/jar",
+    "version": "4.0.2"
   },
   "io.quarkiverse.helm:quarkus-helm::jar:2.0.0": {
     "artifactId": "quarkus-helm",
@@ -4312,7 +4297,7 @@
     "sinceMonth": 1625119200000,
     "sinceYear": 1609480800000,
     "timestamp": 1794597084000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/logging/logback/quarkus-logging-logback/1.3.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.logging.logback/quarkus-logging-logback/1.3.0/jar",
     "version": "1.3.0"
   },
   "io.quarkiverse.logging.splunk:quarkus-logging-splunk::jar:7.0.0": {
@@ -4516,11 +4501,6 @@
     "earliestVersion": "1.0.0.Alpha2",
     "extension": "",
     "groupId": "io.quarkiverse.mcp",
-    "relocation": {
-      "artifactId": "quarkus-mcp-server-http",
-      "groupId": "io.quarkiverse.mcp",
-      "version": "${project.version}"
-    },
     "since": 1736434270000,
     "sinceMonth": 1735711200000,
     "sinceYear": 1735711200000,
@@ -4746,7 +4726,7 @@
     "sinceMonth": 1630476000000,
     "sinceYear": 1609480800000,
     "timestamp": 1794876113000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/microprofile/quarkus-microprofile/3.5.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.microprofile/quarkus-microprofile/3.5.1/jar",
     "version": "3.5.1"
   },
   "io.quarkiverse.minio:quarkus-minio-admin::jar:4.0.0": {
@@ -4837,7 +4817,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-events-messaging/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-messaging/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-events-mongodb::jar:1.0.0": {
@@ -4902,7 +4882,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-moments/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-moments/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-observability::jar:1.0.0": {
@@ -5321,7 +5301,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.oidc-proxy/quarkus-oidc-proxy/1.0.0/jar",
     "version": "1.0.0"
   },
-  "io.quarkiverse.omnifaces:quarkus-omnifaces::jar:5.5.8": {
+  "io.quarkiverse.omnifaces:quarkus-omnifaces::jar:6.5.5.8": {
     "artifactId": "quarkus-omnifaces",
     "classifier": "jar",
     "earliestVersion": "3.0.0",
@@ -5330,9 +5310,8 @@
     "since": 1661688215000,
     "sinceMonth": 1659333600000,
     "sinceYear": 1641016800000,
-    "timestamp": 1795803327000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.omnifaces/quarkus-omnifaces/5.5.8/jar",
-    "version": "5.5.8"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.omnifaces/quarkus-omnifaces/6.5.5.8/jar",
+    "version": "6.5.5.8"
   },
   "io.quarkiverse.openapi.generator:quarkus-openapi-generator-moqu-wiremock::jar:2.25.0": {
     "artifactId": "quarkus-openapi-generator-moqu-wiremock",
@@ -5685,7 +5664,7 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/prettytime/quarkus-prettytime/3.0.0/",
     "version": "3.0.0"
   },
-  "io.quarkiverse.primefaces:quarkus-primefaces::jar:4.17.0-M1": {
+  "io.quarkiverse.primefaces:quarkus-primefaces::jar:4.17.0-M2": {
     "artifactId": "quarkus-primefaces",
     "classifier": "jar",
     "earliestVersion": "2.12.0",
@@ -5694,9 +5673,8 @@
     "since": 1676765281000,
     "sinceMonth": 1675231200000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796148641000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces/4.17.0-M1/jar",
-    "version": "4.17.0-M1"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces/4.17.0-M2/jar",
+    "version": "4.17.0-M2"
   },
   "io.quarkiverse.proxy-wasm:quarkus-proxy-wasm::jar:0.0.2": {
     "artifactId": "quarkus-proxy-wasm",
@@ -5776,7 +5754,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.qubit/quarkus-qubit/1.0.0/jar",
     "version": "1.0.0"
   },
-  "io.quarkiverse.queryable:quarkus-queryable::jar:4.0.4": {
+  "io.quarkiverse.queryable:quarkus-queryable::jar:4.0.7": {
     "artifactId": "quarkus-queryable",
     "classifier": "jar",
     "earliestVersion": "3.16",
@@ -5785,9 +5763,8 @@
     "since": 1795872363000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1795875924000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.queryable/quarkus-queryable/4.0.4/jar",
-    "version": "4.0.4"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.queryable/quarkus-queryable/4.0.7/jar",
+    "version": "4.0.7"
   },
   "io.quarkiverse.quickjs4j:quarkus-quickjs4j::jar:0.0.3": {
     "artifactId": "quarkus-quickjs4j",
@@ -5886,12 +5863,6 @@
     "earliestVersion": "1.1.2",
     "extension": "",
     "groupId": "io.quarkiverse.reactivemessaging.nats-jetstream",
-    "relocation": {
-      "artifactId": "quarkus-messaging-nats-jetstream",
-      "groupId": "io.quarkiverse.reactivemessaging.nats-jetstream",
-      "message": "Update the artifactId in your project build file to io.quarkiverse.reactivemessaging.nats-jetstream:quarkus-messaging-nats-jetstream",
-      "version": "${project.version}"
-    },
     "since": 1705043665000,
     "sinceMonth": 1704088800000,
     "sinceYear": 1704088800000,
@@ -6009,12 +5980,6 @@
     "earliestVersion": "2.1.7",
     "extension": "",
     "groupId": "io.quarkiverse.roq",
-    "relocation": {
-      "artifactId": "quarkus-roq-plugin-asciidoc-l10n",
-      "groupId": "io.quarkiverse.roq",
-      "message": "quarkus-roq-plugin-asciidoc-jruby-l10n was renamed to quarkus-roq-plugin-asciidoc-l10n. Update the artifactId in your project build file.",
-      "version": "${project.version}"
-    },
     "since": 1787561947000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
@@ -6253,7 +6218,7 @@
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
     "timestamp": 1794996220000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/roq/quarkus-roq-theme-the-code/2.2.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-the-code/2.2.1/jar",
     "version": "2.2.1"
   },
   "io.quarkiverse.roq:quarkus-roq::jar:2.2.1": {
@@ -6529,18 +6494,13 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.tika/quarkus-tika/4.1.0/jar",
     "version": "4.1.0"
   },
-  "io.quarkiverse.unleash:quarkus-unleash::jar:1.15.0": {
+  "io.quarkiverse.unleash:quarkus-unleash::jar:2.0.0": {
     "artifactId": "quarkus-unleash",
     "classifier": "jar",
-    "earliestVersion": "0.1.0",
     "extension": "",
     "groupId": "io.quarkiverse.unleash",
-    "since": 1612347946000,
-    "sinceMonth": 1612159200000,
-    "sinceYear": 1609480800000,
-    "timestamp": 1786713907000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.unleash/quarkus-unleash/1.15.0/jar",
-    "version": "1.15.0"
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.unleash/quarkus-unleash/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.vault:quarkus-vault::jar:5.0.0": {
     "artifactId": "quarkus-vault",
@@ -6717,12 +6677,6 @@
     "earliestVersion": "1.4.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-alexa",
-      "groupId": "io.quarkiverse.amazonalexa",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.amazonalexa:${project.artifactId}:1.0.1 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.1"
-    },
     "since": 1586911469000,
     "sinceMonth": 1585720800000,
     "sinceYear": 1577858400000,
@@ -6749,12 +6703,6 @@
     "earliestVersion": "0.19.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-dynamodb",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1562761392000,
     "sinceMonth": 1561960800000,
     "sinceYear": 1546322400000,
@@ -6768,12 +6716,6 @@
     "earliestVersion": "1.10.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-iam",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1605050841000,
     "sinceMonth": 1604210400000,
     "sinceYear": 1577858400000,
@@ -6787,12 +6729,6 @@
     "earliestVersion": "1.5.0.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-kms",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1590562432000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -6871,12 +6807,6 @@
     "earliestVersion": "1.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-s3",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1589999666000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -6890,12 +6820,6 @@
     "earliestVersion": "1.5.0.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-ses",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1590559998000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -6909,12 +6833,6 @@
     "earliestVersion": "1.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-sns",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1590000795000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -6928,12 +6846,6 @@
     "earliestVersion": "1.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-sqs",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1589998425000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -6947,12 +6859,6 @@
     "earliestVersion": "2.0.0.Alpha3",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-amazon-ssm",
-      "groupId": "io.quarkiverse.amazonservices",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.amazonservices:${project.artifactId} and is now managed by the io.quarkus.platform:quarkus-amazon-services-bom:${project.version}. Please, update its groupId in the dependency declaration and import io.quarkus.platform:quarkus-amazon-services-bom:${project.version} in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1621520279000,
     "sinceMonth": 1619848800000,
     "sinceYear": 1609480800000,
@@ -7018,12 +6924,6 @@
     "earliestVersion": "0.23.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-artemis-core",
-      "groupId": "io.quarkiverse.artemis",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.artemis:${project.artifactId}:1.0.3 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.3"
-    },
     "since": 1569439394000,
     "sinceMonth": 1567317600000,
     "sinceYear": 1546322400000,
@@ -7037,12 +6937,6 @@
     "earliestVersion": "0.23.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-artemis-jms",
-      "groupId": "io.quarkiverse.artemis",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.artemis:${project.artifactId}:1.0.3 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.3"
-    },
     "since": 1569439387000,
     "sinceMonth": 1567317600000,
     "sinceYear": 1546322400000,
@@ -7199,12 +7093,6 @@
     "earliestVersion": "1.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-config-consul",
-      "groupId": "io.quarkiverse.config",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.config:quarkus-config-consul. Please, update its groupId in the dependency declaration in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.1"
-    },
     "since": 1590000671000,
     "sinceMonth": 1588312800000,
     "sinceYear": 1577858400000,
@@ -7335,12 +7223,6 @@
     "earliestVersion": "2.13.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-csrf",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1663144063000,
     "sinceMonth": 1662012000000,
     "sinceYear": 1641016800000,
@@ -7913,12 +7795,6 @@
     "earliestVersion": "3.31.2",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-data-hibernate",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.37 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1770201106000,
     "sinceMonth": 1769925600000,
     "sinceYear": 1767247200000,
@@ -8023,12 +7899,6 @@
     "earliestVersion": "2.7.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-hibernate-search-orm-outbox-polling",
-      "groupId": "io.quarkus",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkus:quarkus-hibernate-search-orm-outbox-polling:${project.version}. Please update the artifactId of the dependency in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.7#quarkus-hibernate-search-orm-coordination-outbox-polling-was-renamed",
-      "version": "${project.version}"
-    },
     "since": 1642591495000,
     "sinceMonth": 1641016800000,
     "sinceYear": 1641016800000,
@@ -8042,12 +7912,6 @@
     "earliestVersion": "2.1.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-hibernate-search-orm-elasticsearch-aws",
-      "groupId": "io.quarkiverse.hibernatesearchextras",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.hibernatesearchextras:${project.artifactId}:1.0.1 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.1"
-    },
     "since": 1626343353000,
     "sinceMonth": 1625119200000,
     "sinceYear": 1609480800000,
@@ -8191,12 +8055,6 @@
     "earliestVersion": "0.11.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-jaeger",
-      "groupId": "io.quarkiverse.jaeger",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.jaeger:${project.artifactId}:1.0.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.6",
-      "version": "1.0.0"
-    },
     "since": 1551882517000,
     "sinceMonth": 1551420000000,
     "sinceYear": 1546322400000,
@@ -8236,12 +8094,6 @@
     "earliestVersion": "1.13.1.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-jaxrs",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1617807860000,
     "sinceMonth": 1617256800000,
     "sinceYear": 1609480800000,
@@ -8372,12 +8224,6 @@
     "earliestVersion": "0.23.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-jgit",
-      "groupId": "io.quarkiverse.jgit",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.jgit:${project.artifactId}:1.1.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.1.0"
-    },
     "since": 1569438548000,
     "sinceMonth": 1567317600000,
     "sinceYear": 1546322400000,
@@ -8404,12 +8250,6 @@
     "earliestVersion": "1.2.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-jsch",
-      "groupId": "io.quarkiverse.jsch",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.jsch:${project.artifactId}:1.0.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.0"
-    },
     "since": 1579599940000,
     "sinceMonth": 1577858400000,
     "sinceYear": 1577858400000,
@@ -8488,12 +8328,6 @@
     "earliestVersion": "2.8.0.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-keycloak-admin-rest-client",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1648641561000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
@@ -8507,12 +8341,6 @@
     "earliestVersion": "1.4.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-keycloak-admin-resteasy-client",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1586911693000,
     "sinceMonth": 1585720800000,
     "sinceYear": 1577858400000,
@@ -8721,12 +8549,6 @@
     "earliestVersion": "1.1.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-logging-sentry",
-      "groupId": "io.quarkiverse.loggingsentry",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.loggingsentry:${project.artifactId}:1.0.1 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.1"
-    },
     "since": 1575978906000,
     "sinceMonth": 1575180000000,
     "sinceYear": 1546322400000,
@@ -9026,12 +8848,6 @@
     "earliestVersion": "0.19.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-neo4j",
-      "groupId": "io.quarkiverse.neo4j",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.neo4j:${project.artifactId}:1.0.2 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.2"
-    },
     "since": 1562761031000,
     "sinceMonth": 1561960800000,
     "sinceYear": 1546322400000,
@@ -9084,12 +8900,6 @@
     "earliestVersion": "1.11.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-resteasy-client-oidc-filter",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1609979760000,
     "sinceMonth": 1609480800000,
     "sinceYear": 1609480800000,
@@ -9116,12 +8926,6 @@
     "earliestVersion": "2.0.0.Alpha2",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-oidc-filter",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1620231246000,
     "sinceMonth": 1619848800000,
     "sinceYear": 1609480800000,
@@ -9213,12 +9017,6 @@
     "earliestVersion": "2.7.1.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-oidc-token-propagation",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1644316188000,
     "sinceMonth": 1643695200000,
     "sinceYear": 1641016800000,
@@ -9232,12 +9030,6 @@
     "earliestVersion": "1.11.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-resteasy-client-oidc-token-propagation",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1609975875000,
     "sinceMonth": 1609480800000,
     "sinceYear": 1609480800000,
@@ -9290,12 +9082,6 @@
     "earliestVersion": "1.13.0.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-opentelemetry-exporter-jaeger",
-      "groupId": "io.quarkiverse.opentelemetry.exporter",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.opentelemetry.exporter:${project.artifactId}:1.0.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.14",
-      "version": "2.0.0.Final"
-    },
     "since": 1616593314000,
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
@@ -9309,12 +9095,6 @@
     "earliestVersion": "2.0.0.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-opentelemetry",
-      "groupId": "io.quarkus",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkus:${project.artifactId}:2.14.0.Final and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.14",
-      "version": "${project.version}"
-    },
     "since": 1624442454000,
     "sinceMonth": 1622527200000,
     "sinceYear": 1609480800000,
@@ -9432,12 +9212,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-reactive-messaging-http",
-      "groupId": "io.quarkiverse.reactivemessaging.http",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.neo4j:${project.artifactId}:1.0.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.0"
-    },
     "since": 1608207107000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -9633,12 +9407,6 @@
     "earliestVersion": "1.9.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-resteasy-client-mutiny",
-      "groupId": "io.quarkus",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkus:quarkus-resteasy-client-mutiny:${project.version}. Please update the artifactId of the dependency in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.7#rest-client",
-      "version": "${project.version}"
-    },
     "since": 1602099782000,
     "sinceMonth": 1601532000000,
     "sinceYear": 1577858400000,
@@ -9678,12 +9446,6 @@
     "earliestVersion": "1.13.1.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-jackson",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1617808032000,
     "sinceMonth": 1617256800000,
     "sinceYear": 1609480800000,
@@ -9697,12 +9459,6 @@
     "earliestVersion": "2.8.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-jaxb",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1648034387000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
@@ -9716,12 +9472,6 @@
     "earliestVersion": "2.8.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-jsonb",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1648035914000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
@@ -9735,12 +9485,6 @@
     "earliestVersion": "2.7.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client-kotlin-serialization",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1642591850000,
     "sinceMonth": 1641016800000,
     "sinceYear": 1641016800000,
@@ -9754,12 +9498,6 @@
     "earliestVersion": "1.13.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-client",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1615993359000,
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
@@ -10202,12 +9940,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-common",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608207379000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10221,12 +9953,6 @@
     "earliestVersion": "1.13.1.Final",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jackson-common",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1617808738000,
     "sinceMonth": 1617256800000,
     "sinceYear": 1609480800000,
@@ -10240,12 +9966,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jackson",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608206911000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10259,12 +9979,6 @@
     "earliestVersion": "2.8.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jaxb-common",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1648035932000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
@@ -10278,12 +9992,6 @@
     "earliestVersion": "2.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jaxb",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1636559964000,
     "sinceMonth": 1635746400000,
     "sinceYear": 1609480800000,
@@ -10297,12 +10005,6 @@
     "earliestVersion": "2.8.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jsonb-common",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1648036547000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
@@ -10316,12 +10018,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-jsonb",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608206723000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10335,12 +10031,6 @@
     "earliestVersion": "2.7.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-kotlin-serialization-common",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1642590772000,
     "sinceMonth": 1641016800000,
     "sinceYear": 1641016800000,
@@ -10354,12 +10044,6 @@
     "earliestVersion": "2.7.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-kotlin-serialization",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1642591991000,
     "sinceMonth": 1641016800000,
     "sinceYear": 1641016800000,
@@ -10373,12 +10057,6 @@
     "earliestVersion": "2.0.0.Alpha2",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-kotlin",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1620229728000,
     "sinceMonth": 1619848800000,
     "sinceYear": 1609480800000,
@@ -10392,12 +10070,6 @@
     "earliestVersion": "2.0.0.Alpha1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-links",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1619026831000,
     "sinceMonth": 1617256800000,
     "sinceYear": 1609480800000,
@@ -10411,12 +10083,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-qute",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608206526000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10430,12 +10096,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest-servlet",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608207672000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10449,12 +10109,6 @@
     "earliestVersion": "1.11.0.Beta1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-rest",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1608206502000,
     "sinceMonth": 1606802400000,
     "sinceYear": 1577858400000,
@@ -10488,7 +10142,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkus/quarkus-resteasy/4.0.2/jar",
     "version": "4.0.2"
   },
-  "io.quarkus:quarkus-scala::jar:3.40.2": {
+  "io.quarkus:quarkus-scala::jar:3.40.2.1": {
     "artifactId": "quarkus-scala",
     "classifier": "jar",
     "earliestVersion": "0.23.0",
@@ -10497,9 +10151,8 @@
     "since": 1569438620000,
     "sinceMonth": 1567317600000,
     "sinceYear": 1546322400000,
-    "timestamp": 1795618274000,
-    "url": "https://central.sonatype.com/artifact/io.quarkus/quarkus-scala/3.40.2/jar",
-    "version": "3.40.2"
+    "url": "https://central.sonatype.com/artifact/io.quarkus/quarkus-scala/3.40.2.1/jar",
+    "version": "3.40.2.1"
   },
   "io.quarkus:quarkus-scheduler::jar:4.0.2": {
     "artifactId": "quarkus-scheduler",
@@ -10715,12 +10368,6 @@
     "earliestVersion": "0.11.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-smallrye-opentracing",
-      "groupId": "io.quarkiverse.opentracing",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.opentracing:${project.artifactId}:1.0.0 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.6",
-      "version": "1.0.0"
-    },
     "since": 1551882490000,
     "sinceMonth": 1551420000000,
     "sinceYear": 1546322400000,
@@ -10734,12 +10381,6 @@
     "earliestVersion": "0.17.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging-amqp",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1560948119000,
     "sinceMonth": 1559368800000,
     "sinceYear": 1546322400000,
@@ -10753,12 +10394,6 @@
     "earliestVersion": "0.11.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging-kafka",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1551882290000,
     "sinceMonth": 1551420000000,
     "sinceYear": 1546322400000,
@@ -10772,12 +10407,6 @@
     "earliestVersion": "0.19.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging-mqtt",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1562760676000,
     "sinceMonth": 1561960800000,
     "sinceYear": 1546322400000,
@@ -10791,12 +10420,6 @@
     "earliestVersion": "3.3.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging-pulsar",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1691575288000,
     "sinceMonth": 1690869600000,
     "sinceYear": 1672552800000,
@@ -10810,12 +10433,6 @@
     "earliestVersion": "2.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging-rabbitmq",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1636557865000,
     "sinceMonth": 1635746400000,
     "sinceYear": 1609480800000,
@@ -10829,12 +10446,6 @@
     "earliestVersion": "0.11.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-messaging",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1551882620000,
     "sinceMonth": 1551420000000,
     "sinceYear": 1546322400000,
@@ -11030,12 +10641,6 @@
     "earliestVersion": "2.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-spring-web-resteasy",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1636558730000,
     "sinceMonth": 1635746400000,
     "sinceYear": 1609480800000,
@@ -11049,12 +10654,6 @@
     "earliestVersion": "2.5.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-spring-web-rest",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.9 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1636558340000,
     "sinceMonth": 1635746400000,
     "sinceYear": 1609480800000,
@@ -11107,12 +10706,6 @@
     "earliestVersion": "0.19.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-tika",
-      "groupId": "io.quarkiverse.tika",
-      "message": "${project.groupId}:${project.artifactId}:${project.version} was relocated to io.quarkiverse.tika:${project.artifactId}:1.0.3 and is not managed by io.quarkus.platform:quarkus-bom:${project.version} anymore. Please, update the groupId and add the corresponding version to the dependency declaration in your project configuration. For more information about this change, please refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.3"
-    },
     "since": 1562760934000,
     "sinceMonth": 1561960800000,
     "sinceYear": 1546322400000,
@@ -11152,12 +10745,6 @@
     "earliestVersion": "0.26.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-vault",
-      "groupId": "io.quarkiverse.vault",
-      "message": "${project.groupId}:${project.artifactId} was relocated to io.quarkiverse.vault:${project.artifactId}. Please, update its groupId in the dependency declaration in your project configuration. For more information about this change, please, refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-2.6",
-      "version": "1.0.1"
-    },
     "since": 1571743827000,
     "sinceMonth": 1569909600000,
     "sinceYear": 1546322400000,
@@ -11223,11 +10810,6 @@
     "earliestVersion": "0.12.0",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-reactive-routes",
-      "groupId": "io.quarkus",
-      "message": "The artifact ${project.artifactId} is now named quarkus-reactive-routes. Please update your dependency."
-    },
     "since": 1553094673000,
     "sinceMonth": 1551420000000,
     "sinceYear": 1546322400000,
@@ -11280,12 +10862,6 @@
     "earliestVersion": "1.6.0.CR1",
     "extension": "",
     "groupId": "io.quarkus",
-    "relocation": {
-      "artifactId": "quarkus-web-dependency-locator",
-      "groupId": "io.quarkus",
-      "message": "Update the artifactId in your project build file. Refer to https://github.com/quarkusio/quarkus/wiki/Migration-Guide-3.11 for more information.",
-      "version": "${project.version}"
-    },
     "since": 1593133222000,
     "sinceMonth": 1590991200000,
     "sinceYear": 1577858400000,
@@ -17331,7 +16907,7 @@
     "earliestVersion": "1.26.0.Final",
     "extension": "",
     "groupId": "org.kie.kogito",
-    "since": 1660745859000,
+    "since": 1660745859626,
     "sinceMonth": 1659333600000,
     "sinceYear": 1641016800000,
     "timestamp": 1693910013000,
@@ -17643,7 +17219,7 @@
     "earliestVersion": "1.22.0.Final",
     "extension": "",
     "groupId": "org.kie.kogito",
-    "since": 1652797870000,
+    "since": 1652797870846,
     "sinceMonth": 1651384800000,
     "sinceYear": 1641016800000,
     "timestamp": 1693910003000,
@@ -17747,7 +17323,7 @@
     "earliestVersion": "1.24.0.Final",
     "extension": "",
     "groupId": "org.kie.kogito",
-    "since": 1656691558000,
+    "since": 1656691558476,
     "sinceMonth": 1656655200000,
     "sinceYear": 1641016800000,
     "timestamp": 1693915553000,
