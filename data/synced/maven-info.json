@@ -6,6 +6,19 @@
     "groupId": "${project.groupId}",
     "version": "${project.version}"
   },
+  "ai.nodecode:quarkus-nodecode::jar:0.1.0": {
+    "artifactId": "quarkus-nodecode",
+    "classifier": "jar",
+    "earliestVersion": "0.1.0",
+    "extension": "",
+    "groupId": "ai.nodecode",
+    "since": 1796891111000,
+    "sinceMonth": 1796104800000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1796891111000,
+    "url": "https://central.sonatype.com/artifact/ai.nodecode/quarkus-nodecode/0.1.0/jar",
+    "version": "0.1.0"
+  },
   "ai.timefold.solver:timefold-solver-quarkus-benchmark::jar:2.9.0": {
     "artifactId": "timefold-solver-quarkus-benchmark",
     "classifier": "jar",
@@ -614,7 +627,7 @@
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040699000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-bedrockruntime/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-bedrockruntime/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-ce::jar:3.21.3": {
@@ -724,7 +737,7 @@
     "sinceMonth": 1688191200000,
     "sinceYear": 1672552800000,
     "timestamp": 1795040700000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-crt-client-internal/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-crt-client-internal/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-crt::jar:4.0.0": {
@@ -1715,6 +1728,71 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.bucket4j/quarkus-bucket4j/4.0.0/jar",
     "version": "4.0.0"
   },
+  "io.quarkiverse.businessscore:quarkus-business-score-health::jar:1.0.0": {
+    "artifactId": "quarkus-business-score-health",
+    "classifier": "jar",
+    "earliestVersion": "1.0.0.Alpha4",
+    "extension": "",
+    "groupId": "io.quarkiverse.businessscore",
+    "since": 1718361979000,
+    "sinceMonth": 1717221600000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1758537404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.businessscore/quarkus-business-score-health/1.0.0/jar",
+    "version": "1.0.0"
+  },
+  "io.quarkiverse.businessscore:quarkus-business-score-http::jar:1.0.0": {
+    "artifactId": "quarkus-business-score-http",
+    "classifier": "jar",
+    "earliestVersion": "1.0.0.Alpha4",
+    "extension": "",
+    "groupId": "io.quarkiverse.businessscore",
+    "since": 1718361989000,
+    "sinceMonth": 1717221600000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1758537404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.businessscore/quarkus-business-score-http/1.0.0/jar",
+    "version": "1.0.0"
+  },
+  "io.quarkiverse.businessscore:quarkus-business-score-mailer::jar:1.0.0": {
+    "artifactId": "quarkus-business-score-mailer",
+    "classifier": "jar",
+    "earliestVersion": "1.0.0.Alpha4",
+    "extension": "",
+    "groupId": "io.quarkiverse.businessscore",
+    "since": 1718361955000,
+    "sinceMonth": 1717221600000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1758537404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.businessscore/quarkus-business-score-mailer/1.0.0/jar",
+    "version": "1.0.0"
+  },
+  "io.quarkiverse.businessscore:quarkus-business-score-self-check::jar:1.0.0": {
+    "artifactId": "quarkus-business-score-self-check",
+    "classifier": "jar",
+    "earliestVersion": "1.0.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.businessscore",
+    "since": 1758537404000,
+    "sinceMonth": 1756706400000,
+    "sinceYear": 1735711200000,
+    "timestamp": 1758537404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.businessscore/quarkus-business-score-self-check/1.0.0/jar",
+    "version": "1.0.0"
+  },
+  "io.quarkiverse.businessscore:quarkus-business-score::jar:1.0.0": {
+    "artifactId": "quarkus-business-score",
+    "classifier": "jar",
+    "earliestVersion": "1.0.0.Alpha2",
+    "extension": "",
+    "groupId": "io.quarkiverse.businessscore",
+    "since": 1716380551000,
+    "sinceMonth": 1714543200000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1758537404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.businessscore/quarkus-business-score/1.0.0/jar",
+    "version": "1.0.0"
+  },
   "io.quarkiverse.camunda:quarkus-camunda::jar:4.0.0": {
     "artifactId": "quarkus-camunda",
     "classifier": "jar",
@@ -2066,6 +2144,19 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.dashbuilder/quarkus-dashbuilder/0.32.0/jar",
     "version": "0.32.0"
   },
+  "io.quarkiverse.db-scheduler:quarkus-db-scheduler::jar:4.0.0": {
+    "artifactId": "quarkus-db-scheduler",
+    "classifier": "jar",
+    "earliestVersion": "0.0.1",
+    "extension": "",
+    "groupId": "io.quarkiverse.db-scheduler",
+    "since": 1790099792000,
+    "sinceMonth": 1788242400000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1795178827000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.db-scheduler/quarkus-db-scheduler/4.0.0/jar",
+    "version": "4.0.0"
+  },
   "io.quarkiverse.desktop:quarkus-desktop-awt::jar:1.0.0": {
     "artifactId": "quarkus-desktop-awt",
     "classifier": "jar",
@@ -2076,7 +2167,7 @@
     "sinceMonth": 1788242400000,
     "sinceYear": 1767247200000,
     "timestamp": 1795058405000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/desktop/quarkus-desktop-awt/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.desktop/quarkus-desktop-awt/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.desktop:quarkus-desktop-packaging::jar:1.0.0": {
@@ -2118,7 +2209,33 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/desktop/quarkus-desktop-swt/1.0.0/",
     "version": "1.0.0"
   },
-  "io.quarkiverse.docker:quarkus-docker-client::jar:0.1.2": {
+  "io.quarkiverse.discord4j:quarkus-discord4j-commands::jar:0.0.2": {
+    "artifactId": "quarkus-discord4j-commands",
+    "classifier": "jar",
+    "earliestVersion": "0.0.1",
+    "extension": "",
+    "groupId": "io.quarkiverse.discord4j",
+    "since": 1708192778000,
+    "sinceMonth": 1706767200000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1784538495000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j-commands/0.0.2/jar",
+    "version": "0.0.2"
+  },
+  "io.quarkiverse.discord4j:quarkus-discord4j::jar:0.0.2": {
+    "artifactId": "quarkus-discord4j",
+    "classifier": "jar",
+    "earliestVersion": "0.0.1",
+    "extension": "",
+    "groupId": "io.quarkiverse.discord4j",
+    "since": 1708192778000,
+    "sinceMonth": 1706767200000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1784538495000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j/0.0.2/jar",
+    "version": "0.0.2"
+  },
+  "io.quarkiverse.docker:quarkus-docker-client::jar:0.2.0": {
     "artifactId": "quarkus-docker-client",
     "classifier": "jar",
     "earliestVersion": "0.0.3",
@@ -2127,11 +2244,11 @@
     "since": 1743095002000,
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1782741146000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.docker/quarkus-docker-client/0.1.2/jar",
-    "version": "0.1.2"
+    "timestamp": 1797447013000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.docker/quarkus-docker-client/0.2.0/jar",
+    "version": "0.2.0"
   },
-  "io.quarkiverse.docling:quarkus-docling::jar:1.6.0": {
+  "io.quarkiverse.docling:quarkus-docling::jar:1.6.1": {
     "artifactId": "quarkus-docling",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -2140,9 +2257,9 @@
     "since": 1749842909000,
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
-    "timestamp": 1797020082000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.docling/quarkus-docling/1.6.0/jar",
-    "version": "1.6.0"
+    "timestamp": 1797474841000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.docling/quarkus-docling/1.6.1/jar",
+    "version": "1.6.1"
   },
   "io.quarkiverse.doma:quarkus-doma::jar:1.0.9": {
     "artifactId": "quarkus-doma",
@@ -3027,6 +3144,19 @@
     "timestamp": 1795202411000,
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.jasperreports/quarkus-jasperreports/4.0.0/jar",
     "version": "4.0.0"
+  },
+  "io.quarkiverse.jberet:quarkus-jberet-components::jar:3.0.0": {
+    "artifactId": "quarkus-jberet-components",
+    "classifier": "jar",
+    "earliestVersion": "2.9.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.jberet",
+    "since": 1769776299000,
+    "sinceMonth": 1767247200000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1795532720000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jberet/quarkus-jberet-components/3.0.0/jar",
+    "version": "3.0.0"
   },
   "io.quarkiverse.jberet:quarkus-jberet-rest::jar:3.0.0": {
     "artifactId": "quarkus-jberet-rest",
@@ -5019,7 +5149,7 @@
     "sinceMonth": 1780293600000,
     "sinceYear": 1767247200000,
     "timestamp": 1794584198000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/multitenancy/quarkus-multitenancy-http/0.3.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.multitenancy/quarkus-multitenancy-http/0.3.0/jar",
     "version": "0.3.0"
   },
   "io.quarkiverse.multitenancy:quarkus-multitenancy-messaging-kafka::jar:0.3.0": {
@@ -5529,6 +5659,19 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.openfga/quarkus-openfga-client/3.18.0/jar",
     "version": "3.18.0"
   },
+  "io.quarkiverse.openid-ssf:quarkus-openid-ssf-receiver::jar:0.8.0": {
+    "artifactId": "quarkus-openid-ssf-receiver",
+    "classifier": "jar",
+    "earliestVersion": "0.0.3",
+    "extension": "",
+    "groupId": "io.quarkiverse.openid-ssf",
+    "since": 1778575659000,
+    "sinceMonth": 1777615200000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1796500233000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openid-ssf/quarkus-openid-ssf-receiver/0.8.0/jar",
+    "version": "0.8.0"
+  },
   "io.quarkiverse.openpdf:quarkus-openpdf::jar:4.0.1": {
     "artifactId": "quarkus-openpdf",
     "classifier": "jar",
@@ -5724,6 +5867,19 @@
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/prettytime/quarkus-prettytime/3.0.0/",
     "version": "3.0.0"
   },
+  "io.quarkiverse.primefaces:quarkus-primefaces-extensions::jar:5.17.0-M2": {
+    "artifactId": "quarkus-primefaces-extensions",
+    "classifier": "jar",
+    "earliestVersion": "2.12.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.primefaces",
+    "since": 1676765284000,
+    "sinceMonth": 1675231200000,
+    "sinceYear": 1672552800000,
+    "timestamp": 1797361508000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces-extensions/5.17.0-M2/jar",
+    "version": "5.17.0-M2"
+  },
   "io.quarkiverse.primefaces:quarkus-primefaces::jar:5.17.0-M2": {
     "artifactId": "quarkus-primefaces",
     "classifier": "jar",
@@ -5853,6 +6009,19 @@
     "timestamp": 1795794234000,
     "url": "https://repo1.maven.org/maven2/io/quarkiverse/quinoa/quarkus-quinoa/4.0.1/",
     "version": "4.0.1"
+  },
+  "io.quarkiverse.qute.web:quarkus-qute-web-asciidoc::jar:3.4.5": {
+    "artifactId": "quarkus-qute-web-asciidoc",
+    "classifier": "jar",
+    "earliestVersion": "3.2.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.qute.web",
+    "since": 1728640131000,
+    "sinceMonth": 1727762400000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1775581547000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.qute.web/quarkus-qute-web-asciidoc/3.4.5/jar",
+    "version": "3.4.5"
   },
   "io.quarkiverse.qute.web:quarkus-qute-web-markdown::jar:3.4.5": {
     "artifactId": "quarkus-qute-web-markdown",
@@ -6542,6 +6711,19 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.tektonclient/quarkus-tekton-client/1.3.0/jar",
     "version": "1.3.0"
   },
+  "io.quarkiverse.temporal:quarkus-temporal-test::jar:4.0.1": {
+    "artifactId": "quarkus-temporal-test",
+    "classifier": "jar",
+    "earliestVersion": "0.0.1",
+    "extension": "",
+    "groupId": "io.quarkiverse.temporal",
+    "since": 1723221684000,
+    "sinceMonth": 1722492000000,
+    "sinceYear": 1704088800000,
+    "timestamp": 1795881960000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.temporal/quarkus-temporal-test/4.0.1/jar",
+    "version": "4.0.1"
+  },
   "io.quarkiverse.temporal:quarkus-temporal::jar:4.0.1": {
     "artifactId": "quarkus-temporal",
     "classifier": "jar",
@@ -6567,6 +6749,45 @@
     "timestamp": 1796833718000,
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.tika/quarkus-tika/4.1.0/jar",
     "version": "4.1.0"
+  },
+  "io.quarkiverse.topaz:quarkus-topaz-security::jar:0.3.1": {
+    "artifactId": "quarkus-topaz-security",
+    "classifier": "jar",
+    "earliestVersion": "0.2.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.topaz",
+    "since": 1794685213000,
+    "sinceMonth": 1793512800000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1797351324000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.topaz/quarkus-topaz-security/0.3.1/jar",
+    "version": "0.3.1"
+  },
+  "io.quarkiverse.topaz:quarkus-topaz-zanzibar::jar:0.3.1": {
+    "artifactId": "quarkus-topaz-zanzibar",
+    "classifier": "jar",
+    "earliestVersion": "0.2.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.topaz",
+    "since": 1794685213000,
+    "sinceMonth": 1793512800000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1797351324000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.topaz/quarkus-topaz-zanzibar/0.3.1/jar",
+    "version": "0.3.1"
+  },
+  "io.quarkiverse.topaz:quarkus-topaz::jar:0.3.1": {
+    "artifactId": "quarkus-topaz",
+    "classifier": "jar",
+    "earliestVersion": "0.2.0",
+    "extension": "",
+    "groupId": "io.quarkiverse.topaz",
+    "since": 1794685213000,
+    "sinceMonth": 1793512800000,
+    "sinceYear": 1767247200000,
+    "timestamp": 1797351324000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.topaz/quarkus-topaz/0.3.1/jar",
+    "version": "0.3.1"
   },
   "io.quarkiverse.unleash:quarkus-unleash::jar:2.0.0": {
     "artifactId": "quarkus-unleash",
