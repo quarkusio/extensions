@@ -601,7 +601,7 @@
     "sinceMonth": 1772344800000,
     "sinceYear": 1767247200000,
     "timestamp": 1795040699000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-appconfigdata/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-appconfigdata/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-bedrock::jar:4.0.0": {
@@ -776,7 +776,7 @@
     "sinceMonth": 1638338400000,
     "sinceYear": 1609480800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-dynamodb/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-dynamodb/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-ecr::jar:4.0.0": {
@@ -1257,7 +1257,7 @@
     "sinceMonth": 1680328800000,
     "sinceYear": 1672552800000,
     "timestamp": 1795040702000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-sts/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-sts/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-textract::jar:4.0.0": {
@@ -1270,7 +1270,7 @@
     "sinceMonth": 1751349600000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040702000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-textract/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-textract/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-transfer::jar:4.0.0": {
@@ -1985,7 +1985,7 @@
     "sinceMonth": 1648792800000,
     "sinceYear": 1641016800000,
     "timestamp": 1795558251000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/cxf/quarkus-cxf-rt-features-metrics/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.cxf/quarkus-cxf-rt-features-metrics/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.cxf:quarkus-cxf-rt-management::jar:4.0.0": {
@@ -2742,7 +2742,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.githubapp/quarkus-github-app/3.0.0/jar",
     "version": "3.0.0"
   },
-  "io.quarkiverse.goblin:quarkus-goblin::jar:1.0.2": {
+  "io.quarkiverse.goblin:quarkus-goblin::jar:2.0.0": {
     "artifactId": "quarkus-goblin",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -2751,9 +2751,9 @@
     "since": 1787894772000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1795104891000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/goblin/quarkus-goblin/1.0.2/",
-    "version": "1.0.2"
+    "timestamp": 1797599032000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.goblin/quarkus-goblin/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.googlecloudservices:quarkus-google-cloud-bigquery::jar:2.25.1": {
     "artifactId": "quarkus-google-cloud-bigquery",
@@ -3376,7 +3376,7 @@
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
     "timestamp": 1794762769000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/jms/quarkus-spring-jms/0.4.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jms/quarkus-spring-jms/0.4.1/jar",
     "version": "0.4.1"
   },
   "io.quarkiverse.jnosql:quarkus-jnosql-arangodb::jar:4.0.0": {
@@ -5646,7 +5646,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.openfeature/quarkus-openfeature/2.0.0/jar",
     "version": "2.0.0"
   },
-  "io.quarkiverse.openfga:quarkus-openfga-client::jar:3.18.0": {
+  "io.quarkiverse.openfga:quarkus-openfga-client::jar:3.18.1": {
     "artifactId": "quarkus-openfga-client",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -5655,9 +5655,9 @@
     "since": 1661913158000,
     "sinceMonth": 1659333600000,
     "sinceYear": 1641016800000,
-    "timestamp": 1796163027000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openfga/quarkus-openfga-client/3.18.0/jar",
-    "version": "3.18.0"
+    "timestamp": 1797609013000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openfga/quarkus-openfga-client/3.18.1/jar",
+    "version": "3.18.1"
   },
   "io.quarkiverse.openid-ssf:quarkus-openid-ssf-receiver::jar:0.8.0": {
     "artifactId": "quarkus-openid-ssf-receiver",
@@ -6279,7 +6279,7 @@
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
     "timestamp": 1794996219000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/roq/quarkus-roq-plugin-diagram/2.2.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-diagram/2.2.1/jar",
     "version": "2.2.1"
   },
   "io.quarkiverse.roq:quarkus-roq-plugin-faker::jar:2.2.1": {
@@ -17377,7 +17377,7 @@
     "url": "https://central.sonatype.com/artifact/org.drools/drools-quarkus/10.2.0/jar",
     "version": "10.2.0"
   },
-  "org.jobrunr:quarkus-jobrunr::jar:9.1.0": {
+  "org.jobrunr:quarkus-jobrunr::jar:9.1.1": {
     "artifactId": "quarkus-jobrunr",
     "classifier": "jar",
     "earliestVersion": "4.0.0-RC1",
@@ -17386,9 +17386,9 @@
     "since": 1630303039000,
     "sinceMonth": 1627797600000,
     "sinceYear": 1609480800000,
-    "timestamp": 1796213387000,
-    "url": "https://central.sonatype.com/artifact/org.jobrunr/quarkus-jobrunr/9.1.0/jar",
-    "version": "9.1.0"
+    "timestamp": 1797596146000,
+    "url": "https://central.sonatype.com/artifact/org.jobrunr/quarkus-jobrunr/9.1.1/jar",
+    "version": "9.1.1"
   },
   "org.kie.kogito:kogito-addons-quarkus-camel::jar:1.44.0.Final": {
     "artifactId": "kogito-addons-quarkus-camel",
