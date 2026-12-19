@@ -711,7 +711,7 @@
     "sinceMonth": 1638338400000,
     "sinceYear": 1609480800000,
     "timestamp": 1795040699000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-common/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-common/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-costexplorer::jar:4.0.0": {
@@ -997,7 +997,7 @@
     "sinceMonth": 1701410400000,
     "sinceYear": 1672552800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-opentelemetry-internal/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-opentelemetry-internal/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-paymentcryptography::jar:4.0.0": {
@@ -1153,7 +1153,7 @@
     "sinceMonth": 1638338400000,
     "sinceYear": 1609480800000,
     "timestamp": 1795040702000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-ses/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-ses/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-sesv2::jar:4.0.0": {
@@ -1611,7 +1611,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.azureservices/quarkus-azure-storage-blob/2.0.0/jar",
     "version": "2.0.0"
   },
-  "io.quarkiverse.backstage:quarkus-backstage::jar:0.12.0": {
+  "io.quarkiverse.backstage:quarkus-backstage::jar:1.0.0": {
     "artifactId": "quarkus-backstage",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -1620,9 +1620,9 @@
     "since": 1730736800000,
     "sinceMonth": 1730440800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795224976000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.backstage/quarkus-backstage/0.12.0/jar",
-    "version": "0.12.0"
+    "timestamp": 1797633053000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.backstage/quarkus-backstage/1.0.0/jar",
+    "version": "1.0.0"
   },
   "io.quarkiverse.banner:quarkus-banner::jar:1.6.0": {
     "artifactId": "quarkus-banner",
@@ -1673,7 +1673,7 @@
     "sinceMonth": 1730440800000,
     "sinceYear": 1704088800000,
     "timestamp": 1795128350000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/barcode/quarkus-qrcodegen/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.barcode/quarkus-qrcodegen/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.barcode:quarkus-zxing::jar:4.0.0": {
@@ -2037,7 +2037,7 @@
     "sinceMonth": 1648792800000,
     "sinceYear": 1641016800000,
     "timestamp": 1795558251000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/cxf/quarkus-cxf-rt-ws-security/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.cxf/quarkus-cxf-rt-ws-security/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.cxf:quarkus-cxf-saaj::jar:4.0.0": {
@@ -2206,7 +2206,7 @@
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
     "timestamp": 1795058405000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/desktop/quarkus-desktop-swt/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.desktop/quarkus-desktop-swt/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.discord4j:quarkus-discord4j-commands::jar:0.0.2": {
@@ -2638,7 +2638,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow/2.0.0-CR1/jar",
     "version": "2.0.0-CR1"
   },
-  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:1.0.0": {
+  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:2.0.0": {
     "artifactId": "quarkus-fluentjdbc",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -2647,9 +2647,9 @@
     "since": 1742561477000,
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1742561477000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/1.0.0/jar",
-    "version": "1.0.0"
+    "timestamp": 1797626772000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/2.0.0/jar",
+    "version": "2.0.0"
   },
   "io.quarkiverse.fory:quarkus-fory::jar:2.0.0": {
     "artifactId": "quarkus-fory",
@@ -4481,7 +4481,7 @@
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
     "timestamp": 1794928793000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/logging/splunk/quarkus-logging-splunk/7.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.logging.splunk/quarkus-logging-splunk/7.0.0/jar",
     "version": "7.0.0"
   },
   "io.quarkiverse.loggingjson:quarkus-logging-json::jar:3.6.0": {
@@ -4954,7 +4954,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-events-jdbc/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jdbc/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-events-jms::jar:1.0.0": {
@@ -4980,7 +4980,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-events-jobrunr/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jobrunr/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-events-jpa::jar:1.0.0": {
@@ -4993,7 +4993,7 @@
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
     "timestamp": 1794963308000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/modulith/quarkus-modulith-events-jpa/1.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jpa/1.0.0/jar",
     "version": "1.0.0"
   },
   "io.quarkiverse.modulith:quarkus-modulith-events-messaging::jar:1.0.0": {
@@ -5864,7 +5864,7 @@
     "sinceMonth": 1614578400000,
     "sinceYear": 1609480800000,
     "timestamp": 1795041118000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/prettytime/quarkus-prettytime/3.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.prettytime/quarkus-prettytime/3.0.0/jar",
     "version": "3.0.0"
   },
   "io.quarkiverse.primefaces:quarkus-primefaces-extensions::jar:5.17.0-M2": {
@@ -17903,7 +17903,7 @@
     "earliestVersion": "1.22.0.Final",
     "extension": "",
     "groupId": "org.kie.kogito",
-    "since": 1652797870846,
+    "since": 1652797870000,
     "sinceMonth": 1651384800000,
     "sinceYear": 1641016800000,
     "timestamp": 1693910003000,
