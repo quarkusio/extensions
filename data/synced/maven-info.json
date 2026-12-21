@@ -932,7 +932,7 @@
     "sinceMonth": 1698818400000,
     "sinceYear": 1672552800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-lambda/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-lambda/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-marketplaceentitlement::jar:4.0.0": {
@@ -958,7 +958,7 @@
     "sinceMonth": 1775023200000,
     "sinceYear": 1767247200000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-marketplacemetering/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-marketplacemetering/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-neptune::jar:4.0.0": {
@@ -2661,7 +2661,7 @@
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
     "timestamp": 1795611737000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/fory/quarkus-fory/2.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fory/quarkus-fory/2.0.0/jar",
     "version": "2.0.0"
   },
   "io.quarkiverse.freemarker:quarkus-freemarker::jar:2.0.0": {
@@ -3002,7 +3002,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.groovy/quarkus-groovy/4.0.2/jar",
     "version": "4.0.2"
   },
-  "io.quarkiverse.helm:quarkus-helm::jar:2.0.0": {
+  "io.quarkiverse.helm:quarkus-helm::jar:2.1.0": {
     "artifactId": "quarkus-helm",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -3011,9 +3011,9 @@
     "since": 1649057360000,
     "sinceMonth": 1648792800000,
     "sinceYear": 1641016800000,
-    "timestamp": 1796051480000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.helm/quarkus-helm/2.0.0/jar",
-    "version": "2.0.0"
+    "timestamp": 1797869117000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.helm/quarkus-helm/2.1.0/jar",
+    "version": "2.1.0"
   },
   "io.quarkiverse.hibernatesearchextras:quarkus-hibernate-search-orm-elasticsearch-aws::jar:6.0.0": {
     "artifactId": "quarkus-hibernate-search-orm-elasticsearch-aws",
@@ -5659,7 +5659,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.openfga/quarkus-openfga-client/3.18.1/jar",
     "version": "3.18.1"
   },
-  "io.quarkiverse.openid-ssf:quarkus-openid-ssf-receiver::jar:0.8.0": {
+  "io.quarkiverse.openid-ssf:quarkus-openid-ssf-receiver::jar:0.9.0": {
     "artifactId": "quarkus-openid-ssf-receiver",
     "classifier": "jar",
     "earliestVersion": "0.0.3",
@@ -5668,9 +5668,9 @@
     "since": 1778575659000,
     "sinceMonth": 1777615200000,
     "sinceYear": 1767247200000,
-    "timestamp": 1796500233000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openid-ssf/quarkus-openid-ssf-receiver/0.8.0/jar",
-    "version": "0.8.0"
+    "timestamp": 1797809463000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openid-ssf/quarkus-openid-ssf-receiver/0.9.0/jar",
+    "version": "0.9.0"
   },
   "io.quarkiverse.openpdf:quarkus-openpdf::jar:4.0.1": {
     "artifactId": "quarkus-openpdf",
@@ -6007,7 +6007,7 @@
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
     "timestamp": 1795794234000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/quinoa/quarkus-quinoa/4.0.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.quinoa/quarkus-quinoa/4.0.1/jar",
     "version": "4.0.1"
   },
   "io.quarkiverse.qute.web:quarkus-qute-web-asciidoc::jar:3.4.5": {
@@ -6075,7 +6075,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.reactivemessaging.http/quarkus-reactive-messaging-http/2.10.0/jar",
     "version": "2.10.0"
   },
-  "io.quarkiverse.reactivemessaging.nats-jetstream:quarkus-messaging-nats-jetstream::jar:4.0.2": {
+  "io.quarkiverse.reactivemessaging.nats-jetstream:quarkus-messaging-nats-jetstream::jar:4.0.3": {
     "artifactId": "quarkus-messaging-nats-jetstream",
     "classifier": "jar",
     "earliestVersion": "1.12.0",
@@ -6084,9 +6084,9 @@
     "since": 1725287094000,
     "sinceMonth": 1725170400000,
     "sinceYear": 1704088800000,
-    "timestamp": 1797406547000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.reactivemessaging.nats-jetstream/quarkus-messaging-nats-jetstream/4.0.2/jar",
-    "version": "4.0.2"
+    "timestamp": 1797861019000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.reactivemessaging.nats-jetstream/quarkus-messaging-nats-jetstream/4.0.3/jar",
+    "version": "4.0.3"
   },
   "io.quarkiverse.reactivemessaging.nats-jetstream:quarkus-reactive-messsaging-nats-jetstream::jar:1.11.0": {
     "artifactId": "quarkus-reactive-messsaging-nats-jetstream",
