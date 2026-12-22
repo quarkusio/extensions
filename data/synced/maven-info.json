@@ -149,7 +149,7 @@
     "url": "https://central.sonatype.com/artifact/com.hazelcast/quarkus-hazelcast-client/4.1.0/jar",
     "version": "4.1.0"
   },
-  "com.vaadin:vaadin-quarkus-extension::jar:25.4.0": {
+  "com.vaadin:vaadin-quarkus-extension::jar:25.4.1": {
     "artifactId": "vaadin-quarkus-extension",
     "classifier": "jar",
     "earliestVersion": "23.0.0",
@@ -158,9 +158,9 @@
     "since": 1646152803000,
     "sinceMonth": 1646114400000,
     "sinceYear": 1641016800000,
-    "timestamp": 1797261638000,
-    "url": "https://central.sonatype.com/artifact/com.vaadin/vaadin-quarkus-extension/25.4.0/jar",
-    "version": "25.4.0"
+    "timestamp": 1797926682000,
+    "url": "https://central.sonatype.com/artifact/com.vaadin/vaadin-quarkus-extension/25.4.1/jar",
+    "version": "25.4.1"
   },
   "io.carbonintensity:quarkus-green-scheduler::jar:0.8.6": {
     "artifactId": "quarkus-green-scheduler",
@@ -549,7 +549,7 @@
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040699000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-apigateway/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-apigateway/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-apigatewaymanagementapi::jar:4.0.0": {
@@ -1023,7 +1023,7 @@
     "sinceMonth": 1727762400000,
     "sinceYear": 1704088800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-paymentcryptographydata/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-paymentcryptographydata/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-rds::jar:4.0.0": {
@@ -1036,7 +1036,7 @@
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-rds/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-rds/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-rdsdata::jar:4.0.0": {
@@ -1244,7 +1244,7 @@
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040702000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-ssooidc/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-ssooidc/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-sts::jar:4.0.0": {
@@ -1299,7 +1299,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-messaging-amazon-sqs/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.angusmail:quarkus-angus-mail::jar:0.0.5": {
+  "io.quarkiverse.angusmail:quarkus-angus-mail::jar:1.0.0": {
     "artifactId": "quarkus-angus-mail",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -1308,9 +1308,9 @@
     "since": 1736859558000,
     "sinceMonth": 1735711200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1758842276000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.angusmail/quarkus-angus-mail/0.0.5/jar",
-    "version": "0.0.5"
+    "timestamp": 1797878409000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.angusmail/quarkus-angus-mail/1.0.0/jar",
+    "version": "1.0.0"
   },
   "io.quarkiverse.antivirus:quarkus-antivirus::jar:4.0.1": {
     "artifactId": "quarkus-antivirus",
@@ -5188,7 +5188,7 @@
     "sinceMonth": 1633068000000,
     "sinceYear": 1609480800000,
     "timestamp": 1795610777000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/mybatis/quarkus-mybatis-plus/3.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.mybatis/quarkus-mybatis-plus/3.0.0/jar",
     "version": "3.0.0"
   },
   "io.quarkiverse.mybatis:quarkus-mybatis::jar:3.0.0": {
@@ -5503,7 +5503,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.omnifaces/quarkus-omnifaces/6.5.5.9/jar",
     "version": "6.5.5.9"
   },
-  "io.quarkiverse.openapi.generator:quarkus-openapi-generator-moqu-wiremock::jar:2.25.0": {
+  "io.quarkiverse.openapi.generator:quarkus-openapi-generator-moqu-wiremock::jar:2.26.0": {
     "artifactId": "quarkus-openapi-generator-moqu-wiremock",
     "classifier": "jar",
     "earliestVersion": "2.9.0",
@@ -5512,11 +5512,11 @@
     "since": 1742575769000,
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795736721000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openapi.generator/quarkus-openapi-generator-moqu-wiremock/2.25.0/jar",
-    "version": "2.25.0"
+    "timestamp": 1797884404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openapi.generator/quarkus-openapi-generator-moqu-wiremock/2.26.0/jar",
+    "version": "2.26.0"
   },
-  "io.quarkiverse.openapi.generator:quarkus-openapi-generator-server::jar:2.25.0": {
+  "io.quarkiverse.openapi.generator:quarkus-openapi-generator-server::jar:2.26.0": {
     "artifactId": "quarkus-openapi-generator-server",
     "classifier": "jar",
     "earliestVersion": "2.4.1",
@@ -5525,11 +5525,11 @@
     "since": 1710341066000,
     "sinceMonth": 1709272800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1795736721000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/openapi/generator/quarkus-openapi-generator-server/2.25.0/",
-    "version": "2.25.0"
+    "timestamp": 1797884404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openapi.generator/quarkus-openapi-generator-server/2.26.0/jar",
+    "version": "2.26.0"
   },
-  "io.quarkiverse.openapi.generator:quarkus-openapi-generator::jar:2.25.0": {
+  "io.quarkiverse.openapi.generator:quarkus-openapi-generator::jar:2.26.0": {
     "artifactId": "quarkus-openapi-generator",
     "classifier": "jar",
     "earliestVersion": "0.1.0",
@@ -5538,9 +5538,9 @@
     "since": 1645017230000,
     "sinceMonth": 1643695200000,
     "sinceYear": 1641016800000,
-    "timestamp": 1795736722000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openapi.generator/quarkus-openapi-generator/2.25.0/jar",
-    "version": "2.25.0"
+    "timestamp": 1797884404000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.openapi.generator/quarkus-openapi-generator/2.26.0/jar",
+    "version": "2.26.0"
   },
   "io.quarkiverse.opencv:quarkus-opencv::jar:2.1.0": {
     "artifactId": "quarkus-opencv",
