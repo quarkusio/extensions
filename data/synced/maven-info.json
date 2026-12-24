@@ -906,7 +906,7 @@
     "sinceMonth": 1704088800000,
     "sinceYear": 1704088800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-kinesis/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-kinesis/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-kms::jar:4.0.0": {
@@ -2209,7 +2209,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.desktop/quarkus-desktop-swt/1.0.0/jar",
     "version": "1.0.0"
   },
-  "io.quarkiverse.discord4j:quarkus-discord4j-commands::jar:0.0.2": {
+  "io.quarkiverse.discord4j:quarkus-discord4j-commands::jar:0.2.0": {
     "artifactId": "quarkus-discord4j-commands",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -2218,11 +2218,11 @@
     "since": 1708192778000,
     "sinceMonth": 1706767200000,
     "sinceYear": 1704088800000,
-    "timestamp": 1784538495000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j-commands/0.0.2/jar",
-    "version": "0.0.2"
+    "timestamp": 1798135184000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j-commands/0.2.0/jar",
+    "version": "0.2.0"
   },
-  "io.quarkiverse.discord4j:quarkus-discord4j::jar:0.0.2": {
+  "io.quarkiverse.discord4j:quarkus-discord4j::jar:0.2.0": {
     "artifactId": "quarkus-discord4j",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -2231,9 +2231,9 @@
     "since": 1708192778000,
     "sinceMonth": 1706767200000,
     "sinceYear": 1704088800000,
-    "timestamp": 1784538495000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j/0.0.2/jar",
-    "version": "0.0.2"
+    "timestamp": 1798135184000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.discord4j/quarkus-discord4j/0.2.0/jar",
+    "version": "0.2.0"
   },
   "io.quarkiverse.docker:quarkus-docker-client::jar:0.2.0": {
     "artifactId": "quarkus-docker-client",
@@ -3337,7 +3337,7 @@
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
     "timestamp": 1794762769000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/jms/quarkus-jms-ironjacamar/0.4.1/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jms/quarkus-jms-ironjacamar/0.4.1/jar",
     "version": "0.4.1"
   },
   "io.quarkiverse.jms:quarkus-jms::jar:0.4.1": {
@@ -3379,7 +3379,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.jms/quarkus-spring-jms/0.4.1/jar",
     "version": "0.4.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-arangodb::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-arangodb::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-arangodb",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3388,11 +3388,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-arangodb/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-arangodb/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-cassandra::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-cassandra::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-cassandra",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3401,11 +3401,11 @@
     "since": 1746804635000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-cassandra/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-cassandra/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-core::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-core::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-core",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -3414,11 +3414,11 @@
     "since": 1679348062000,
     "sinceMonth": 1677650400000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-core/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-core/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-couchdb::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-couchdb::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-couchdb",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3427,9 +3427,9 @@
     "since": 1746804635000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-couchdb/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-couchdb/4.0.1/jar",
+    "version": "4.0.1"
   },
   "io.quarkiverse.jnosql:quarkus-jnosql-document-mongodb::jar:3.3.4": {
     "artifactId": "quarkus-jnosql-document-mongodb",
@@ -3444,7 +3444,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-document-mongodb/3.3.4/jar",
     "version": "3.3.4"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-dynamodb::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-dynamodb::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-dynamodb",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3453,11 +3453,11 @@
     "since": 1746804635000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-dynamodb/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-dynamodb/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-elasticsearch::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-elasticsearch::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-elasticsearch",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3466,11 +3466,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-elasticsearch/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-elasticsearch/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-hazelcast::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-hazelcast::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-hazelcast",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3479,11 +3479,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300050000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-hazelcast/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092339000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-hazelcast/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-mongodb::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-mongodb::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-mongodb",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3492,11 +3492,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-mongodb/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-mongodb/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-neo4j::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-neo4j::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-neo4j",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3505,11 +3505,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-neo4j/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-neo4j/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-oracle-nosql::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-oracle-nosql::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-oracle-nosql",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3518,11 +3518,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-oracle-nosql/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-oracle-nosql/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-redis::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-redis::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-redis",
     "classifier": "jar",
     "earliestVersion": "3.5.0",
@@ -3531,11 +3531,11 @@
     "since": 1786475335000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-redis/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-redis/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-solr::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-solr::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-solr",
     "classifier": "jar",
     "earliestVersion": "3.4.0",
@@ -3544,11 +3544,11 @@
     "since": 1746804634000,
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-solr/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-solr/4.0.1/jar",
+    "version": "4.0.1"
   },
-  "io.quarkiverse.jnosql:quarkus-jnosql-valkey::jar:4.0.0": {
+  "io.quarkiverse.jnosql:quarkus-jnosql-valkey::jar:4.0.1": {
     "artifactId": "quarkus-jnosql-valkey",
     "classifier": "jar",
     "earliestVersion": "3.5.0",
@@ -3557,9 +3557,9 @@
     "since": 1786475335000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1795300051000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-valkey/4.0.0/jar",
-    "version": "4.0.0"
+    "timestamp": 1798092340000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.jnosql/quarkus-jnosql-valkey/4.0.1/jar",
+    "version": "4.0.1"
   },
   "io.quarkiverse.jooq:quarkus-jooq::jar:2.2.0": {
     "artifactId": "quarkus-jooq",
@@ -4562,7 +4562,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.mapstruct/quarkus-mapstruct/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.mateu:quarkus-mateu::jar:1.2.0": {
+  "io.quarkiverse.mateu:quarkus-mateu::jar:1.3.0": {
     "artifactId": "quarkus-mateu",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4571,9 +4571,9 @@
     "since": 1794850788000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1795678851000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.mateu/quarkus-mateu/1.2.0/jar",
-    "version": "1.2.0"
+    "timestamp": 1798103003000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.mateu/quarkus-mateu/1.3.0/jar",
+    "version": "1.3.0"
   },
   "io.quarkiverse.mavenresolver:quarkus-maven-resolver::jar:0.0.5": {
     "artifactId": "quarkus-maven-resolver",
@@ -5971,7 +5971,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.qubit/quarkus-qubit/1.0.0/jar",
     "version": "1.0.0"
   },
-  "io.quarkiverse.queryable:quarkus-queryable::jar:4.0.7": {
+  "io.quarkiverse.queryable:quarkus-queryable::jar:4.0.8": {
     "artifactId": "quarkus-queryable",
     "classifier": "jar",
     "earliestVersion": "3.16",
@@ -5980,9 +5980,9 @@
     "since": 1795872363000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1796943596000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.queryable/quarkus-queryable/4.0.7/jar",
-    "version": "4.0.7"
+    "timestamp": 1798058706000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.queryable/quarkus-queryable/4.0.8/jar",
+    "version": "4.0.8"
   },
   "io.quarkiverse.quickjs4j:quarkus-quickjs4j::jar:0.1.0": {
     "artifactId": "quarkus-quickjs4j",
@@ -6864,7 +6864,7 @@
     "sinceMonth": 1675231200000,
     "sinceYear": 1672552800000,
     "timestamp": 1795704816000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/wiremock/quarkus-wiremock/2.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.wiremock/quarkus-wiremock/2.0.0/jar",
     "version": "2.0.0"
   },
   "io.quarkiverse.zanzibar:quarkus-zanzibar-authzed::jar:2.17.0": {
