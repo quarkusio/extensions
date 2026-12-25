@@ -497,7 +497,7 @@
     "sinceMonth": 1746079200000,
     "sinceYear": 1735711200000,
     "timestamp": 1795040699000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-account/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-account/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-acm::jar:4.0.0": {
@@ -854,7 +854,7 @@
     "sinceMonth": 1638338400000,
     "sinceYear": 1609480800000,
     "timestamp": 1795040701000,
-    "url": "https://repo1.maven.org/maven2/io/quarkiverse/amazonservices/quarkus-amazon-iam/4.0.0/",
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.amazonservices/quarkus-amazon-iam/4.0.0/jar",
     "version": "4.0.0"
   },
   "io.quarkiverse.amazonservices:quarkus-amazon-inspector2::jar:4.0.0": {
@@ -2638,7 +2638,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow/2.0.0-CR1/jar",
     "version": "2.0.0-CR1"
   },
-  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:2.0.0": {
+  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:2.3.0": {
     "artifactId": "quarkus-fluentjdbc",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -2647,9 +2647,9 @@
     "since": 1742561477000,
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1797626772000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/2.0.0/jar",
-    "version": "2.0.0"
+    "timestamp": 1798193115000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/2.3.0/jar",
+    "version": "2.3.0"
   },
   "io.quarkiverse.fory:quarkus-fory::jar:2.0.0": {
     "artifactId": "quarkus-fory",
@@ -4562,7 +4562,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.mapstruct/quarkus-mapstruct/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.mateu:quarkus-mateu::jar:1.3.0": {
+  "io.quarkiverse.mateu:quarkus-mateu::jar:1.3.1": {
     "artifactId": "quarkus-mateu",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4571,9 +4571,9 @@
     "since": 1794850788000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798103003000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.mateu/quarkus-mateu/1.3.0/jar",
-    "version": "1.3.0"
+    "timestamp": 1798220716000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.mateu/quarkus-mateu/1.3.1/jar",
+    "version": "1.3.1"
   },
   "io.quarkiverse.mavenresolver:quarkus-maven-resolver::jar:0.0.5": {
     "artifactId": "quarkus-maven-resolver",
@@ -5867,7 +5867,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.prettytime/quarkus-prettytime/3.0.0/jar",
     "version": "3.0.0"
   },
-  "io.quarkiverse.primefaces:quarkus-primefaces-extensions::jar:5.17.0-M2": {
+  "io.quarkiverse.primefaces:quarkus-primefaces-extensions::jar:5.17.0-M3": {
     "artifactId": "quarkus-primefaces-extensions",
     "classifier": "jar",
     "earliestVersion": "2.12.0",
@@ -5876,11 +5876,11 @@
     "since": 1676765284000,
     "sinceMonth": 1675231200000,
     "sinceYear": 1672552800000,
-    "timestamp": 1797361508000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces-extensions/5.17.0-M2/jar",
-    "version": "5.17.0-M2"
+    "timestamp": 1798137878000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces-extensions/5.17.0-M3/jar",
+    "version": "5.17.0-M3"
   },
-  "io.quarkiverse.primefaces:quarkus-primefaces::jar:5.17.0-M2": {
+  "io.quarkiverse.primefaces:quarkus-primefaces::jar:5.17.0-M3": {
     "artifactId": "quarkus-primefaces",
     "classifier": "jar",
     "earliestVersion": "2.12.0",
@@ -5889,9 +5889,9 @@
     "since": 1676765281000,
     "sinceMonth": 1675231200000,
     "sinceYear": 1672552800000,
-    "timestamp": 1797361508000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces/5.17.0-M2/jar",
-    "version": "5.17.0-M2"
+    "timestamp": 1798137878000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.primefaces/quarkus-primefaces/5.17.0-M3/jar",
+    "version": "5.17.0-M3"
   },
   "io.quarkiverse.proxy-wasm:quarkus-proxy-wasm::jar:0.0.2": {
     "artifactId": "quarkus-proxy-wasm",
