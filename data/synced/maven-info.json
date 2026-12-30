@@ -4484,7 +4484,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.logging.splunk/quarkus-logging-splunk/7.0.0/jar",
     "version": "7.0.0"
   },
-  "io.quarkiverse.loggingjson:quarkus-logging-json::jar:3.6.0": {
+  "io.quarkiverse.loggingjson:quarkus-logging-json::jar:4.0.0": {
     "artifactId": "quarkus-logging-json",
     "classifier": "jar",
     "earliestVersion": "0.3.0",
@@ -4493,9 +4493,9 @@
     "since": 1611138075000,
     "sinceMonth": 1609480800000,
     "sinceYear": 1609480800000,
-    "timestamp": 1793447111000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.loggingjson/quarkus-logging-json/3.6.0/jar",
-    "version": "3.6.0"
+    "timestamp": 1798640360000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.loggingjson/quarkus-logging-json/4.0.0/jar",
+    "version": "4.0.0"
   },
   "io.quarkiverse.loggingmanager:quarkus-logging-manager::jar:4.0.0": {
     "artifactId": "quarkus-logging-manager",
@@ -4944,7 +4944,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.minio/quarkus-minio/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-jdbc::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-jdbc::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-jdbc",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4953,11 +4953,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jdbc/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jdbc/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-jms::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-jms::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-jms",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4966,11 +4966,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jms/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jms/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-jobrunr::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-jobrunr::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-jobrunr",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4979,11 +4979,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jobrunr/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jobrunr/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-jpa::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-jpa::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-jpa",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -4992,11 +4992,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jpa/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-jpa/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-messaging::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-messaging::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-messaging",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5005,11 +5005,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-messaging/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-messaging/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-mongodb::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-mongodb::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-mongodb",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5018,11 +5018,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-mongodb/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-mongodb/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events-neo4j::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events-neo4j::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events-neo4j",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5031,11 +5031,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-neo4j/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events-neo4j/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-events::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-events::jar:2.2.0": {
     "artifactId": "quarkus-modulith-events",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5044,11 +5044,11 @@
     "since": 1794963309000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-events/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-flyway::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-flyway::jar:2.2.0": {
     "artifactId": "quarkus-modulith-flyway",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5057,11 +5057,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-flyway/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-flyway/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-moments::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-moments::jar:2.2.0": {
     "artifactId": "quarkus-modulith-moments",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5070,11 +5070,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559731000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-moments/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-moments/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith-observability::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith-observability::jar:2.2.0": {
     "artifactId": "quarkus-modulith-observability",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5083,11 +5083,11 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559732000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-observability/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith-observability/2.2.0/jar",
+    "version": "2.2.0"
   },
-  "io.quarkiverse.modulith:quarkus-modulith::jar:2.1.0": {
+  "io.quarkiverse.modulith:quarkus-modulith::jar:2.2.0": {
     "artifactId": "quarkus-modulith",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -5096,9 +5096,9 @@
     "since": 1794963308000,
     "sinceMonth": 1793512800000,
     "sinceYear": 1767247200000,
-    "timestamp": 1798559732000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith/2.1.0/jar",
-    "version": "2.1.0"
+    "timestamp": 1798601103000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.modulith/quarkus-modulith/2.2.0/jar",
+    "version": "2.2.0"
   },
   "io.quarkiverse.moneta:quarkus-moneta::jar:7.0.0": {
     "artifactId": "quarkus-moneta",
@@ -17351,7 +17351,7 @@
     "url": "https://central.sonatype.com/artifact/org.camunda.bpm.quarkus/camunda-bpm-quarkus-engine/7.24.0/jar",
     "version": "7.24.0"
   },
-  "org.citrusframework:citrus-quarkus::jar:5.2.1": {
+  "org.citrusframework:citrus-quarkus::jar:5.3.0": {
     "artifactId": "citrus-quarkus",
     "classifier": "jar",
     "earliestVersion": "4.0.0",
@@ -17360,9 +17360,9 @@
     "since": 1698245813000,
     "sinceMonth": 1696140000000,
     "sinceYear": 1672552800000,
-    "timestamp": 1795828586000,
-    "url": "https://central.sonatype.com/artifact/org.citrusframework/citrus-quarkus/5.2.1/jar",
-    "version": "5.2.1"
+    "timestamp": 1798631120000,
+    "url": "https://central.sonatype.com/artifact/org.citrusframework/citrus-quarkus/5.3.0/jar",
+    "version": "5.3.0"
   },
   "org.drools:drools-quarkus::jar:10.2.0": {
     "artifactId": "drools-quarkus",
