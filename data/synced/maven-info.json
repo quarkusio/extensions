@@ -2638,7 +2638,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.flow/quarkus-flow/2.0.0-CR1/jar",
     "version": "2.0.0-CR1"
   },
-  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:2.4.0": {
+  "io.quarkiverse.fluentjdbc:quarkus-fluentjdbc::jar:2.6.0": {
     "artifactId": "quarkus-fluentjdbc",
     "classifier": "jar",
     "earliestVersion": "1.0.0",
@@ -2647,9 +2647,9 @@
     "since": 1742561477000,
     "sinceMonth": 1740808800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1798469391000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/2.4.0/jar",
-    "version": "2.4.0"
+    "timestamp": 1798726260000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.fluentjdbc/quarkus-fluentjdbc/2.6.0/jar",
+    "version": "2.6.0"
   },
   "io.quarkiverse.fory:quarkus-fory::jar:2.0.0": {
     "artifactId": "quarkus-fory",
@@ -5815,7 +5815,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.pdfbox/quarkus-pdfbox/4.0.0/jar",
     "version": "4.0.0"
   },
-  "io.quarkiverse.playwright:quarkus-playwright::jar:4.0.1": {
+  "io.quarkiverse.playwright:quarkus-playwright::jar:4.0.2": {
     "artifactId": "quarkus-playwright",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -5824,9 +5824,9 @@
     "since": 1694008748000,
     "sinceMonth": 1693548000000,
     "sinceYear": 1672552800000,
-    "timestamp": 1796649628000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.playwright/quarkus-playwright/4.0.1/jar",
-    "version": "4.0.1"
+    "timestamp": 1798662089000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.playwright/quarkus-playwright/4.0.2/jar",
+    "version": "4.0.2"
   },
   "io.quarkiverse.poi:quarkus-poi::jar:4.0.0": {
     "artifactId": "quarkus-poi",
@@ -6146,7 +6146,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.retrofit/quarkus-easy-retrofit/1.2.0/jar",
     "version": "1.2.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-data::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-data::jar:2.3.0": {
     "artifactId": "quarkus-roq-data",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -6155,11 +6155,11 @@
     "since": 1719496240000,
     "sinceMonth": 1717221600000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996218000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-data/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-data/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-editor::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-editor::jar:2.3.0": {
     "artifactId": "quarkus-roq-editor",
     "classifier": "jar",
     "earliestVersion": "2.1.0.BETA2",
@@ -6168,11 +6168,11 @@
     "since": 1770127712000,
     "sinceMonth": 1769925600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996218000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-editor/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-editor/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-frontmatter::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-frontmatter::jar:2.3.0": {
     "artifactId": "quarkus-roq-frontmatter",
     "classifier": "jar",
     "earliestVersion": "0.0.3",
@@ -6181,11 +6181,11 @@
     "since": 1725032338000,
     "sinceMonth": 1722492000000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-frontmatter/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-frontmatter/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-generator::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-generator::jar:2.3.0": {
     "artifactId": "quarkus-roq-generator",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -6194,11 +6194,11 @@
     "since": 1719496241000,
     "sinceMonth": 1717221600000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-generator/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-generator/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-aliases::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-aliases::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-aliases",
     "classifier": "jar",
     "earliestVersion": "0.0.9",
@@ -6207,9 +6207,9 @@
     "since": 1728924935000,
     "sinceMonth": 1727762400000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-aliases/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-aliases/2.3.0/jar",
+    "version": "2.3.0"
   },
   "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc-jruby-l10n::jar:2.1.9": {
     "artifactId": "quarkus-roq-plugin-asciidoc-jruby-l10n",
@@ -6230,7 +6230,7 @@
     "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc-jruby-l10n/2.1.9/jar",
     "version": "2.1.9"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc-jruby::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc-jruby::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-asciidoc-jruby",
     "classifier": "jar",
     "earliestVersion": "1.0.8",
@@ -6239,11 +6239,11 @@
     "since": 1734731127000,
     "sinceMonth": 1733032800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc-jruby/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc-jruby/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc-l10n::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc-l10n::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-asciidoc-l10n",
     "classifier": "jar",
     "earliestVersion": "2.2.0",
@@ -6252,11 +6252,11 @@
     "since": 1791999733000,
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc-l10n/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc-l10n/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-asciidoc::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-asciidoc",
     "classifier": "jar",
     "earliestVersion": "1.0.0.CR3",
@@ -6265,11 +6265,11 @@
     "since": 1730220920000,
     "sinceMonth": 1727762400000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-asciidoc/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-diagram::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-diagram::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-diagram",
     "classifier": "jar",
     "earliestVersion": "1.6.2",
@@ -6278,11 +6278,11 @@
     "since": 1751030886000,
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-diagram/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-diagram/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-faker::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-faker::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-faker",
     "classifier": "jar",
     "earliestVersion": "2.0.0.BETA1",
@@ -6291,11 +6291,11 @@
     "since": 1763903094000,
     "sinceMonth": 1761976800000,
     "sinceYear": 1735711200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-faker/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-faker/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-hybrid::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-hybrid::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-hybrid",
     "classifier": "jar",
     "earliestVersion": "2.1.5",
@@ -6304,11 +6304,11 @@
     "since": 1783109580000,
     "sinceMonth": 1782885600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-hybrid/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-hybrid/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-lunr::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-lunr::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-lunr",
     "classifier": "jar",
     "earliestVersion": "1.4.0",
@@ -6317,11 +6317,11 @@
     "since": 1743778737000,
     "sinceMonth": 1743487200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-lunr/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739105000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-lunr/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-markdown::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-markdown::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-markdown",
     "classifier": "jar",
     "earliestVersion": "1.0.2",
@@ -6330,11 +6330,11 @@
     "since": 1730990225000,
     "sinceMonth": 1730440800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-markdown/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-markdown/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-og-card::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-og-card::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-og-card",
     "classifier": "jar",
     "earliestVersion": "2.1.7",
@@ -6343,11 +6343,11 @@
     "since": 1787561947000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-og-card/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-og-card/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-qrcode::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-qrcode::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-qrcode",
     "classifier": "jar",
     "earliestVersion": "1.0.5",
@@ -6356,11 +6356,11 @@
     "since": 1733150090000,
     "sinceMonth": 1733032800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-qrcode/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-qrcode/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-series::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-series::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-series",
     "classifier": "jar",
     "earliestVersion": "1.0.6",
@@ -6369,11 +6369,11 @@
     "since": 1733763748000,
     "sinceMonth": 1733032800000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-series/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-series/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-sitemap::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-sitemap::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-sitemap",
     "classifier": "jar",
     "earliestVersion": "1.2.0",
@@ -6382,11 +6382,11 @@
     "since": 1736885478000,
     "sinceMonth": 1735711200000,
     "sinceYear": 1735711200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-sitemap/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-sitemap/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-tagging::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-tagging::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-tagging",
     "classifier": "jar",
     "earliestVersion": "0.0.9",
@@ -6395,11 +6395,11 @@
     "since": 1728924965000,
     "sinceMonth": 1727762400000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-tagging/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-tagging/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-plugin-toc::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-plugin-toc::jar:2.3.0": {
     "artifactId": "quarkus-roq-plugin-toc",
     "classifier": "jar",
     "earliestVersion": "2.1.8",
@@ -6408,11 +6408,11 @@
     "since": 1788187492000,
     "sinceMonth": 1785564000000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996219000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-toc/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-plugin-toc/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-theme-default::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-theme-default::jar:2.3.0": {
     "artifactId": "quarkus-roq-theme-default",
     "classifier": "jar",
     "earliestVersion": "1.0.0.CR2",
@@ -6421,11 +6421,11 @@
     "since": 1729262513000,
     "sinceMonth": 1727762400000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996220000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-default/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-default/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-theme-linktree::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-theme-linktree::jar:2.3.0": {
     "artifactId": "quarkus-roq-theme-linktree",
     "classifier": "jar",
     "earliestVersion": "2.1.5",
@@ -6434,11 +6434,11 @@
     "since": 1783109580000,
     "sinceMonth": 1782885600000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996220000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-linktree/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-linktree/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-theme-resume::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-theme-resume::jar:2.3.0": {
     "artifactId": "quarkus-roq-theme-resume",
     "classifier": "jar",
     "earliestVersion": "1.6.1",
@@ -6447,11 +6447,11 @@
     "since": 1748965660000,
     "sinceMonth": 1748757600000,
     "sinceYear": 1735711200000,
-    "timestamp": 1794996220000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-resume/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-resume/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq-theme-the-code::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq-theme-the-code::jar:2.3.0": {
     "artifactId": "quarkus-roq-theme-the-code",
     "classifier": "jar",
     "earliestVersion": "2.2.0",
@@ -6460,11 +6460,11 @@
     "since": 1791999733000,
     "sinceMonth": 1790834400000,
     "sinceYear": 1767247200000,
-    "timestamp": 1794996220000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-the-code/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq-theme-the-code/2.3.0/jar",
+    "version": "2.3.0"
   },
-  "io.quarkiverse.roq:quarkus-roq::jar:2.2.1": {
+  "io.quarkiverse.roq:quarkus-roq::jar:2.3.0": {
     "artifactId": "quarkus-roq",
     "classifier": "jar",
     "earliestVersion": "0.0.1",
@@ -6473,9 +6473,9 @@
     "since": 1719496241000,
     "sinceMonth": 1717221600000,
     "sinceYear": 1704088800000,
-    "timestamp": 1794996220000,
-    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq/2.2.1/jar",
-    "version": "2.2.1"
+    "timestamp": 1798739106000,
+    "url": "https://central.sonatype.com/artifact/io.quarkiverse.roq/quarkus-roq/2.3.0/jar",
+    "version": "2.3.0"
   },
   "io.quarkiverse.rsocket:quarkus-rsocket::jar:0": {
     "artifactId": "quarkus-rsocket",
